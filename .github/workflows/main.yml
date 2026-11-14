@@ -59,7 +59,7 @@ jobs:
         run: git config --global core.autocrlf false
 
       - name: Get the project
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1, runs on Node.js 24
 
       - name: Find the project folder and the build number
         run: |
@@ -95,7 +95,7 @@ jobs:
           "Build $pass ($stamp), version $numeric, installer $setupBase.exe"
 
       - name: Set up Python 3.12
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0, runs on Node.js 24
         with:
           python-version: '3.12'
 
@@ -279,7 +279,7 @@ jobs:
 
       - name: Keep the screenshot with this run
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2, runs on Node.js 24
         with:
           name: windows-screenshot
           path: ${{ runner.temp }}/shots
@@ -493,7 +493,7 @@ jobs:
 
       - name: Keep the installer, the zips and the Defender report with this run
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2, runs on Node.js 24
         with:
           name: the-forge-windows
           path: |

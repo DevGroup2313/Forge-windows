@@ -7,9 +7,16 @@ See LICENCE.txt. Every distributed copy carries a build marker.
 THE FORGE ON A WINDOWS PC
 =========================
 
-Build 656 (9s88), 2026-10-28. Made by The Forge, 28 October 2026.
+Build 657 (9s89), 2026-11-28. Made by The Forge, 28 November 2026.
 
-New in 656. The Forge carries Ingenium 6.8.12, whose Career Studio has a
+New in 657. Four new sticky note papers, the wisteria shades the
+family's notes now share: Hydrangea, Orchid, Lilac grey and Wisteria,
+each with its own deep night, and the swatches in two rows. Primrose
+keeps its pastel yellow by day and turns a champagne taupe by night in
+place of the olive bronze. The six papers are otherwise as they were.
+The full page carries Ingenium 6.8.12, Carpe Diem 1058 and Inkwell 7.52.
+
+New in 656, the build before. The Forge carries Ingenium 6.8.12, whose Career Studio has a
 calm Today (only the next small step of each application, with its
 closing date), a checklist made from each posting's own sentences, a
 statement of purpose, a teaching statement, a funding application and
@@ -19,7 +26,7 @@ and other people she helps), each with its own applications. Ingenium
 6.8.12 carries this build of the Forge. Everything else is as in 655.
 The full page carries Ingenium 6.8.12, Carpe Diem 1058 and Inkwell 7.52.
 
-New in 655, the build before. The Forge carries Ingenium 6.8.11, in which a model works on
+New in 655. The Forge carries Ingenium 6.8.11, in which a model works on
 her apps the way a careful engineer does: it searches, reads the exact
 lines, changes them, runs the app and mends its errors, in Code, in a
 chat with files and on the Build page, with Claude, Kimi, Ollama and the

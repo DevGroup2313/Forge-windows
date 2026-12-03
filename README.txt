@@ -7,16 +7,24 @@ See LICENCE.txt. Every distributed copy carries a build marker.
 THE FORGE ON A WINDOWS PC
 =========================
 
-Build 657 (9s89), 2026-11-28. Made by The Forge, 28 November 2026.
+Build 658 (9s90), 2026-12-03. Made by The Forge, 3 December 2026.
 
-New in 657. Four new sticky note papers, the wisteria shades the
+New in 658. The side bar's keys now lie flat at rest in every look, by
+day, by night and in Folio, as Ingenium's and Phaistos's rows do: under
+the pointer a soft tint and a lift of one pixel with no shadow, and the
+chosen page marked by its colour. The apps' keys at the foot of the bar
+stay raised. The Quiet Screen's side key shows a dove, as in Ingenium,
+and so do its Quiet screen and I need quiet keys. The full page carries
+Ingenium 6.8.12, Carpe Diem 1058 and Inkwell 7.52.
+
+New in 657, the build before. Four new sticky note papers, the wisteria shades the
 family's notes now share: Hydrangea, Orchid, Lilac grey and Wisteria,
 each with its own deep night, and the swatches in two rows. Primrose
 keeps its pastel yellow by day and turns a champagne taupe by night in
 place of the olive bronze. The six papers are otherwise as they were.
 The full page carries Ingenium 6.8.12, Carpe Diem 1058 and Inkwell 7.52.
 
-New in 656, the build before. The Forge carries Ingenium 6.8.12, whose Career Studio has a
+New in 656. The Forge carries Ingenium 6.8.12, whose Career Studio has a
 calm Today (only the next small step of each application, with its
 closing date), a checklist made from each posting's own sentences, a
 statement of purpose, a teaching statement, a funding application and

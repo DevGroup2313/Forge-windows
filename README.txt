@@ -7,9 +7,25 @@ See LICENCE.txt. Every distributed copy carries a build marker.
 THE FORGE ON A WINDOWS PC
 =========================
 
-Build 658 (9s90), 2026-12-03. Made by The Forge, 3 December 2026.
+Build 659 (9s91), 2026-12-04. Made by The Forge, 4 December 2026.
 
-New in 658. The side bar's keys now lie flat at rest in every look, by
+New in 659. The Quiet Screen is new: a scene drawn in 3D, a paper
+lantern afloat on dark water under an elven night, its light growing as
+you breathe in and fading as you breathe out. On the far shore stands a
+city by night, rendered in 3D with its lamps lit and mirrored in the
+water. Babylon comes first. A key with the city's name lists seven:
+Alexandria, Thebes, Babylon, Tenochtitlan, a Minoan town, Angkor and the
+starlit city. The one you choose is kept. Each city is an imagined view,
+not an exact likeness. The words speak of the city and the lantern, and
+end: "The fire is banked, and your work will keep." The one way back is
+as before. A new key, Soft sound, plays water and a soft chord that
+breathes with the light; it stays off until you turn it on. Minimal
+motion and Calm mode hold the scene still. The screen is light on the
+device: it draws little, rests after a few minutes untouched, and stops
+drawing while the page is hidden. The full page carries Ingenium 6.8.12,
+Carpe Diem 1058 and Inkwell 7.52.
+
+New in 658, the build before. The side bar's keys now lie flat at rest in every look, by
 day, by night and in Folio, as Ingenium's and Phaistos's rows do: under
 the pointer a soft tint and a lift of one pixel with no shadow, and the
 chosen page marked by its colour. The apps' keys at the foot of the bar
@@ -17,7 +33,7 @@ stay raised. The Quiet Screen's side key shows a dove, as in Ingenium,
 and so do its Quiet screen and I need quiet keys. The full page carries
 Ingenium 6.8.12, Carpe Diem 1058 and Inkwell 7.52.
 
-New in 657, the build before. Four new sticky note papers, the wisteria shades the
+New in 657. Four new sticky note papers, the wisteria shades the
 family's notes now share: Hydrangea, Orchid, Lilac grey and Wisteria,
 each with its own deep night, and the swatches in two rows. Primrose
 keeps its pastel yellow by day and turns a champagne taupe by night in

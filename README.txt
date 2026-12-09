@@ -7,9 +7,27 @@ See LICENCE.txt. Every distributed copy carries a build marker.
 THE FORGE ON A WINDOWS PC
 =========================
 
-Build 660 (9s92), 2026-12-09. Made by The Forge, 9 December 2026.
+Build 661 (9s93), 2026-12-09. Made by The Forge, 9 December 2026.
 
-New in 660. The Quiet Screen has its own Day look. In the Day theme, the
+New in 661. The Quiet Screen can now be explored. Drag to look along the
+city, scroll or pinch to come closer, and press twice quickly to come
+closer still; the arrow keys, + and − do the same, and 0 brings back the
+whole view. Every part answers a press: the land, the water, the sky and
+the lantern. By night the city's lights brighten where you press; by day
+its windows catch the sun and birds rise. The lantern is drawn as sharp
+as the screen; over it the pointer is a hand, under the pointer it
+brightens, and a press makes it flare, dip and rock. A small key at the
+top right, a landscape sign on clear glass (the sun by day, the moon by
+night), opens a panel with its own Day look and Night look. There you
+choose the light (by the hour, or dawn, morning, noon, afternoon, golden
+hour or dusk by day; moonrise, moonlight or deep night by night), come
+closer or go back to the whole view, choose the city, how the clouds
+drift, whether birds or falling stars pass, whether the words stay on
+the screen, whether it keeps moving, and how loud its soft sound is.
+Your choices are kept. The Guide's entry for the screen says so. The
+full page carries Ingenium 6.8.12, Carpe Diem 1058 and Inkwell 7.52.
+
+New in 660, the build before. The Quiet Screen has its own Day look. In the Day theme, the
 city across the water stands in the sun under a blue sky with white
 clouds, and the keys and the list of cities are pale and lit, with dark
 words. At night it keeps its stars, its lamps and its moon. The screen
@@ -24,7 +42,7 @@ Minoan town, Angkor, the elven valley, Númenor and Velaris, each by day
 and by night. The full page carries Ingenium 6.8.12, Carpe Diem 1058 and
 Inkwell 7.52.
 
-New in 659, the build before. The Quiet Screen is new: a scene drawn in 3D, a paper
+New in 659. The Quiet Screen is new: a scene drawn in 3D, a paper
 lantern afloat on dark water under an elven night, its light growing as
 you breathe in and fading as you breathe out. On the far shore stands a
 city by night, rendered in 3D with its lamps lit and mirrored in the

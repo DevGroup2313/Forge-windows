@@ -7,9 +7,24 @@ See LICENCE.txt. Every distributed copy carries a build marker.
 THE FORGE ON A WINDOWS PC
 =========================
 
-Build 659 (9s91), 2026-12-04. Made by The Forge, 4 December 2026.
+Build 660 (9s92), 2026-12-09. Made by The Forge, 9 December 2026.
 
-New in 659. The Quiet Screen is new: a scene drawn in 3D, a paper
+New in 660. The Quiet Screen has its own Day look. In the Day theme, the
+city across the water stands in the sun under a blue sky with white
+clouds, and the keys and the list of cities are pale and lit, with dark
+words. At night it keeps its stars, its lamps and its moon. The screen
+answers every press, even while motion is held still (Minimal motion,
+Calm mode or the device's reduced motion): a press on the water spreads
+rings, a press on the lantern rocks it, and the scene moves for a few
+seconds before it rests again. Moving the pointer leaves a wake on the
+water. By day, a press on the sky sends a flight of birds across it; at
+night, a press there brings a falling star. The list now holds nine
+cities: Babylon (still the first), Alexandria, Thebes, Tenochtitlan, a
+Minoan town, Angkor, the elven valley, Númenor and Velaris, each by day
+and by night. The full page carries Ingenium 6.8.12, Carpe Diem 1058 and
+Inkwell 7.52.
+
+New in 659, the build before. The Quiet Screen is new: a scene drawn in 3D, a paper
 lantern afloat on dark water under an elven night, its light growing as
 you breathe in and fading as you breathe out. On the far shore stands a
 city by night, rendered in 3D with its lamps lit and mirrored in the
@@ -25,7 +40,7 @@ device: it draws little, rests after a few minutes untouched, and stops
 drawing while the page is hidden. The full page carries Ingenium 6.8.12,
 Carpe Diem 1058 and Inkwell 7.52.
 
-New in 658, the build before. The side bar's keys now lie flat at rest in every look, by
+New in 658. The side bar's keys now lie flat at rest in every look, by
 day, by night and in Folio, as Ingenium's and Phaistos's rows do: under
 the pointer a soft tint and a lift of one pixel with no shadow, and the
 chosen page marked by its colour. The apps' keys at the foot of the bar

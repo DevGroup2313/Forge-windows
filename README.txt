@@ -7,9 +7,26 @@ See LICENCE.txt. Every distributed copy carries a build marker.
 THE FORGE ON A WINDOWS PC
 =========================
 
-Build 662 (9s94), 2026-12-18. Made by The Forge, 18 December 2026.
+Build 663 (9s95), 2026-12-18. Made by The Forge, 18 December 2026.
 
-New in 662. Open the Inbox, the first key on the Thoughts reminder card,
+New in 663. The Quiet Screen has a new place across the water: the
+Citadelle, the great fortress of northern Haiti, on the real shape of
+its mountain (made from NASA's public survey of the ground's heights),
+by Day and by Night, with the forest on its slopes moving in the wind.
+Babylon is still the first of the ten places. In the screen's panel, a
+new part, Water, chooses what floats in the middle: the lantern, a water
+lily, a glass float, a paper boat, or nothing at all. Without the
+lantern, a soft ring spreads over the water each time you breathe out,
+and the words on the screen follow it, ending as before with the Forge's
+own: the fire is banked, and your work will keep. The sky moves too: the
+northern lights rise and fall, and the clouds drift and change their
+shape. The six falls of the elven valley are now real filmed water, and
+the day's birds are gulls drawn from a real gull model. The credits for
+the gull model, the film and the ground's heights are in
+THIRD_PARTY_NOTICES.txt. The full page carries Ingenium 6.8.12, Carpe
+Diem 1058 and Inkwell 7.52.
+
+New in 662, the build before. Open the Inbox, the first key on the Thoughts reminder card,
 now stands up from its card by Day and by Night, as it does in Ingenium
 8.57. By Night it looked flat against the dark card; it now sits on a
 darker lip with a fine ring round it, rises a little under the pointer
@@ -20,7 +37,7 @@ is the one Ingenium 8.57 carries, whole; it is used in the same way as
 before. The full page carries Ingenium 6.8.12, Carpe Diem 1058 and
 Inkwell 7.52.
 
-New in 661, the build before. The Quiet Screen can now be explored. Drag to look along the
+New in 661. The Quiet Screen can now be explored. Drag to look along the
 city, scroll or pinch to come closer, and press twice quickly to come
 closer still; the arrow keys, + and − do the same, and 0 brings back the
 whole view. Every part answers a press: the land, the water, the sky and

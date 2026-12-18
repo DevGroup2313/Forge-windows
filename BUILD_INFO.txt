@@ -1,9 +1,9 @@
 The Forge
 Build: 2026-12-18
-Pass: 662
-Stamp: 9s94
+Pass: 663
+Stamp: 9s95
 Copyright (c) 2026 Yannie D. Forest. All rights reserved.
 NO LICENCE IS GRANTED.
 
 Fingerprints (SHA-256). A copy whose fingerprint differs is not the owner's release (LICENCE.txt):
-  ae1c5ed63f7896085fc3ee229326629160ff0998ad71cd818d6bf07249a7f872  the_forge.html (81452476 bytes)
+  deda3c69c8f50b1e211a69b08f81553feeacca5090220ea2026105f9943e7494  the_forge.html (85624712 bytes)

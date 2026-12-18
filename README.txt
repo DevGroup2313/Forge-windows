@@ -7,9 +7,20 @@ See LICENCE.txt. Every distributed copy carries a build marker.
 THE FORGE ON A WINDOWS PC
 =========================
 
-Build 661 (9s93), 2026-12-09. Made by The Forge, 9 December 2026.
+Build 662 (9s94), 2026-12-18. Made by The Forge, 18 December 2026.
 
-New in 661. The Quiet Screen can now be explored. Drag to look along the
+New in 662. Open the Inbox, the first key on the Thoughts reminder card,
+now stands up from its card by Day and by Night, as it does in Ingenium
+8.57. By Night it looked flat against the dark card; it now sits on a
+darker lip with a fine ring round it, rises a little under the pointer
+and presses down when pressed. By Day it keeps its blue face on a deeper
+blue lip. When motion is held still (Calm mode or the device's reduced
+motion), the key changes at once instead of gliding. The Thoughts panel
+is the one Ingenium 8.57 carries, whole; it is used in the same way as
+before. The full page carries Ingenium 6.8.12, Carpe Diem 1058 and
+Inkwell 7.52.
+
+New in 661, the build before. The Quiet Screen can now be explored. Drag to look along the
 city, scroll or pinch to come closer, and press twice quickly to come
 closer still; the arrow keys, + and − do the same, and 0 brings back the
 whole view. Every part answers a press: the land, the water, the sky and
@@ -27,7 +38,7 @@ the screen, whether it keeps moving, and how loud its soft sound is.
 Your choices are kept. The Guide's entry for the screen says so. The
 full page carries Ingenium 6.8.12, Carpe Diem 1058 and Inkwell 7.52.
 
-New in 660, the build before. The Quiet Screen has its own Day look. In the Day theme, the
+New in 660. The Quiet Screen has its own Day look. In the Day theme, the
 city across the water stands in the sun under a blue sky with white
 clouds, and the keys and the list of cities are pale and lit, with dark
 words. At night it keeps its stars, its lamps and its moon. The screen

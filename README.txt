@@ -7,9 +7,23 @@ See LICENCE.txt. Every distributed copy carries a build marker.
 THE FORGE ON A WINDOWS PC
 =========================
 
-Build 663 (9s95), 2026-12-18. Made by The Forge, 18 December 2026.
+Build 664 (9s96), 2026-12-20. Made by The Forge, 20 December 2026.
 
-New in 663. The Quiet Screen has a new place across the water: the
+New in 664. On the Quiet Screen, each place now has its own real flower
+on the water, made as films are made, by following the light: thin
+petals with the light passing through them, their fine veins, and the
+sky and the sun on them; by Night the same flower glows from within. A
+press on the flower is answered as the stones on Vesta's water answer,
+with their own sounds: it sinks a little under your finger, rings spread
+over the water, and it springs back when you let go. The panel's Water
+part names each place's own things. The sky has real clouds that drift
+with the wind you choose, and a new choice, Weather: fair, showers or
+rain. The trees of seven more places move in the wind, the Citadelle is
+seen from about a kilometre and a half, and the soft murmur of water
+under the music is gone. The full page carries Ingenium 6.8.12, Carpe
+Diem 1058 and Inkwell 7.52.
+
+New in 663, the build before. The Quiet Screen has a new place across the water: the
 Citadelle, the great fortress of northern Haiti, on the real shape of
 its mountain (made from NASA's public survey of the ground's heights),
 by Day and by Night, with the forest on its slopes moving in the wind.
@@ -26,7 +40,7 @@ the gull model, the film and the ground's heights are in
 THIRD_PARTY_NOTICES.txt. The full page carries Ingenium 6.8.12, Carpe
 Diem 1058 and Inkwell 7.52.
 
-New in 662, the build before. Open the Inbox, the first key on the Thoughts reminder card,
+New in 662. Open the Inbox, the first key on the Thoughts reminder card,
 now stands up from its card by Day and by Night, as it does in Ingenium
 8.57. By Night it looked flat against the dark card; it now sits on a
 darker lip with a fine ring round it, rises a little under the pointer

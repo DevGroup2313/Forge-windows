@@ -7,9 +7,20 @@ See LICENCE.txt. Every distributed copy carries a build marker.
 THE FORGE ON A WINDOWS PC
 =========================
 
-Build 664 (9s96), 2026-12-20. Made by The Forge, 20 December 2026.
+Build 665 (9s97), 2026-12-21. Made by The Forge, 21 December 2026.
 
-New in 664. On the Quiet Screen, each place now has its own real flower
+New in 665. On the Quiet Screen, three places now have a boat among
+their own things on the water, made as the flowers were, by following
+the light: the Minoan town a Minoan ship, its hull painted with running
+spirals, its sail of linen and a cabin of hide at its stern; Babylon a
+reed boat of the marshes, its bundles of reeds bound with cord and drawn
+up into curled horns; and Númenor a white sailing ship with a gilded
+prow. By Night each is lit by the moon and its own lanterns. The Quiet
+Screen's panel offers them in its Water part, beside each place's
+flowers. The full page carries Ingenium 6.8.12, Carpe Diem 1058 and
+Inkwell 7.52.
+
+New in 664, the build before. On the Quiet Screen, each place now has its own real flower
 on the water, made as films are made, by following the light: thin
 petals with the light passing through them, their fine veins, and the
 sky and the sun on them; by Night the same flower glows from within. A
@@ -23,7 +34,7 @@ seen from about a kilometre and a half, and the soft murmur of water
 under the music is gone. The full page carries Ingenium 6.8.12, Carpe
 Diem 1058 and Inkwell 7.52.
 
-New in 663, the build before. The Quiet Screen has a new place across the water: the
+New in 663. The Quiet Screen has a new place across the water: the
 Citadelle, the great fortress of northern Haiti, on the real shape of
 its mountain (made from NASA's public survey of the ground's heights),
 by Day and by Night, with the forest on its slopes moving in the wind.

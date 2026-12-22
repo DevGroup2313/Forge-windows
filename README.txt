@@ -7,9 +7,19 @@ See LICENCE.txt. Every distributed copy carries a build marker.
 THE FORGE ON A WINDOWS PC
 =========================
 
-Build 665 (9s97), 2026-12-21. Made by The Forge, 21 December 2026.
+Build 666 (9s98), 2026-12-22. Made by The Forge, 22 December 2026.
 
-New in 665. On the Quiet Screen, three places now have a boat among
+New in 666. On the Quiet Screen, La Citadelle can now be visited up
+close. With the Citadelle chosen, the key Visit La Citadelle opens the
+fortress over the whole screen, as it stands on its mountain above
+Milot: two pictures made by following the light on the real ground of
+the mountain, by Day in the sunlight and by Night by moonlight under the
+stars. Its grass and leaves move in the wind, and by Night its stars
+twinkle. Drag to look around, scroll or pinch to come closer, and About
+La Citadelle tells its story. The full page carries Ingenium 6.8.12,
+Carpe Diem 1058 and Inkwell 7.52.
+
+New in 665, the build before. On the Quiet Screen, three places now have a boat among
 their own things on the water, made as the flowers were, by following
 the light: the Minoan town a Minoan ship, its hull painted with running
 spirals, its sail of linen and a cabin of hide at its stern; Babylon a
@@ -20,7 +30,7 @@ Screen's panel offers them in its Water part, beside each place's
 flowers. The full page carries Ingenium 6.8.12, Carpe Diem 1058 and
 Inkwell 7.52.
 
-New in 664, the build before. On the Quiet Screen, each place now has its own real flower
+New in 664. On the Quiet Screen, each place now has its own real flower
 on the water, made as films are made, by following the light: thin
 petals with the light passing through them, their fine veins, and the
 sky and the sun on them; by Night the same flower glows from within. A

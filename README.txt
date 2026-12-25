@@ -7,9 +7,29 @@ See LICENCE.txt. Every distributed copy carries a build marker.
 THE FORGE ON A WINDOWS PC
 =========================
 
-Build 668 (9t00), 2026-12-25. Made by The Forge, 25 December 2026.
+Build 669 (9t01), 2026-12-25. Made by The Forge, 25 December 2026.
 
-New in 668. The introduction door is new, the third design the owner
+New in 669. The Guidebook and the About panel are redesigned, as the
+owner approved on 25 December 2026: each opens under the Forge's anvil,
+the door's own picture, with the Forge's name, a short line saying what
+the panel holds, and its words in the door's two typefaces. The
+Guidebook keeps its search, its parts with their chapters and the guided
+tour's key, now in the app's language; About ends with the build's
+number under a fine copper rule. Both have their own Day look and their
+own Night look and follow the theme at once. The anvil no longer has a
+grey square round it, on the door or in the panels, at the owner's word:
+it keeps its shadow under its feet and its hammer, and it still answers
+a press, by the mouse, a touch or the keyboard: the forge flares and
+sparks fly. Nothing moves while Motion is reduced, and the door's anvil
+now follows the Forge's own Motion setting as well. In French the door's
+words no longer rise over its Display, Guide and About keys, and its
+first key says Ouvrir l’Éditeur, as it says Open the Editor in English.
+The Guidebook no longer looks for its tour key every 1.2 seconds while
+the Forge is open; it places the key as the Guidebook opens, so the
+Forge does a little less at rest. The full page carries Ingenium 6.8.12,
+Carpe Diem 1058 and Inkwell 7.52.
+
+New in 668, the build before. The introduction door is new, the third design the owner
 approved on 25 December 2026, made neater the same day at the owner's
 word: it fills the screen and carries one rendered still life as its
 emblem, the Forge's anvil with its glowing bar and hammer, with the
@@ -29,7 +49,7 @@ it. GitHub's Mac now also checks that the window opens over most of the
 screen the first time and then at the size it was left at. The full page
 carries Ingenium 6.8.12, Carpe Diem 1058 and Inkwell 7.52.
 
-New in 667, the build before. On Windows and on the Mac, the Forge's window now opens at
+New in 667. On Windows and on the Mac, the Forge's window now opens at
 the size it was last left at, and the first time over most of the
 screen, so it need not be made larger at each start; a room opened in a
 window of its own opens at that size too. Nothing changes on the iPhone,

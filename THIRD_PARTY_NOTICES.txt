@@ -33,9 +33,10 @@ licences require. They are not the owner's work, and the owner's licence does no
    embedded and redistributed with software, but not sold by themselves; each font file keeps its copyright notice and
    licence in its own metadata:
    - Cormorant and Cormorant Garamond, by Christian Thalmann (Catharsis Fonts), in Ingenium and Inkwell, and on the
-     Forge's own introduction door (from 668).
+     Forge's own introduction door (from 668) and in its Guidebook and About (from 669).
      https://github.com/CatharsisFonts/Cormorant
-   - Cinzel, by Natanael Gama, in Ingenium's documents and on the Forge's own introduction door (from 668).
+   - Cinzel, by Natanael Gama, in Ingenium's documents and on the Forge's own introduction door (from 668) and in
+     its Guidebook and About (from 669).
      https://github.com/NDISCOVER/Cinzel
 
 5. SCOWL (Spell Checker Oriented Word Lists), the dictionary of the Inkwell the Forge carries

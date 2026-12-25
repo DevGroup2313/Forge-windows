@@ -7,16 +7,36 @@ See LICENCE.txt. Every distributed copy carries a build marker.
 THE FORGE ON A WINDOWS PC
 =========================
 
-Build 667 (9s99), 2026-12-24. Made by The Forge, 24 December 2026.
+Build 668 (9t00), 2026-12-25. Made by The Forge, 25 December 2026.
 
-New in 667. On Windows and on the Mac, the Forge's window now opens at
+New in 668. The introduction door is new, the third design the owner
+approved on 25 December 2026, made neater the same day at the owner's
+word: it fills the screen and carries one rendered still life as its
+emblem, the Forge's anvil with its glowing bar and hammer, with the
+Forge's name beneath it like a cabinet's label; press the anvil and
+sparks fly (the hint is the anvil's own tooltip now, no longer a label
+over it). On a phone or a tablet standing up the door shows less: no
+engraved plate behind the anvil, the welcome in two lines, shorter keys
+with one edge, and the day's shapes by their names. It has its own Day
+look and its own Night look, its picture lit by a window by Day and by
+the forge's glow by Night, and follows the theme at once; nothing moves
+at rest, and Minimal motion stills it. On the Mac the app's icon is the
+round seal at its full size, with no grey square, on the Desktop and in
+the Dock, open or closed: the download no longer carries the half-made
+icon file that the build's own test opening on GitHub's Mac left in it,
+and the app now checks that its seal is really in place before it trusts
+it. GitHub's Mac now also checks that the window opens over most of the
+screen the first time and then at the size it was left at. The full page
+carries Ingenium 6.8.12, Carpe Diem 1058 and Inkwell 7.52.
+
+New in 667, the build before. On Windows and on the Mac, the Forge's window now opens at
 the size it was last left at, and the first time over most of the
 screen, so it need not be made larger at each start; a room opened in a
 window of its own opens at that size too. Nothing changes on the iPhone,
 the iPad or the Fire tablet. The full page carries Ingenium 6.8.12,
 Carpe Diem 1058 and Inkwell 7.52.
 
-New in 666, the build before. On the Quiet Screen, La Citadelle can now be visited up
+New in 666. On the Quiet Screen, La Citadelle can now be visited up
 close. With the Citadelle chosen, the key Visit La Citadelle opens the
 fortress over the whole screen, as it stands on its mountain above
 Milot: two pictures made by following the light on the real ground of

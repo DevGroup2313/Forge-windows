@@ -7,9 +7,23 @@ See LICENCE.txt. Every distributed copy carries a build marker.
 THE FORGE ON A WINDOWS PC
 =========================
 
-Build 669 (9t01), 2026-12-25. Made by The Forge, 25 December 2026.
+Build 671 (9t03), 2026-12-26. Made by The Forge, 26 December 2026.
 
-New in 669. The Guidebook and the About panel are redesigned, as the
+New in 671. On the Quiet Screen, the waterfalls of the elven valley and
+of Velaris are now real water, filmed at real falls in Yosemite and in
+the Grand Canyon, and each stands where such a fall would: the great
+falls at the head of their valleys, down a high cliff, and the elven
+valley's two small falls over the edge of a cliff, out of a wood and
+down into trees. The dark stains the drawn water had left on the rock
+are gone. Four quiet scenes join the cities: the Moonlit lake, the Moon
+in mist, Dusk and the Lantern, each by Day and by Night, on one calm
+lake, in the list of places under Quiet scenes. Over Velaris by Night a
+river of stars crosses the sky with a crescent moon, and in every place
+the water's mirror is truer. The makers of the films are named in the
+notices. The full page carries Ingenium 6.8.12, Carpe Diem 1058 and
+Inkwell 7.52.
+
+New in 669, the build before. The Guidebook and the About panel are redesigned, as the
 owner approved on 25 December 2026: each opens under the Forge's anvil,
 the door's own picture, with the Forge's name, a short line saying what
 the panel holds, and its words in the door's two typefaces. The
@@ -29,7 +43,7 @@ the Forge is open; it places the key as the Guidebook opens, so the
 Forge does a little less at rest. The full page carries Ingenium 6.8.12,
 Carpe Diem 1058 and Inkwell 7.52.
 
-New in 668, the build before. The introduction door is new, the third design the owner
+New in 668. The introduction door is new, the third design the owner
 approved on 25 December 2026, made neater the same day at the owner's
 word: it fills the screen and carries one rendered still life as its
 emblem, the Forge's anvil with its glowing bar and hammer, with the

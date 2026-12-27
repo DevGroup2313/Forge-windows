@@ -7,9 +7,20 @@ See LICENCE.txt. Every distributed copy carries a build marker.
 THE FORGE ON A WINDOWS PC
 =========================
 
-Build 672 (9t04), 2026-12-27. Made by The Forge, 27 December 2026.
+Build 673 (9t05), 2026-12-27. Made by The Forge, 27 December 2026.
 
-New in 672. The Forge now keeps what it saves under names of its own. It
+New in 673. The Author Studio has a new room, The page. Point at any
+part of The Forge and it lifts; press it, and a bar beside it rewrites
+it where it stands, copies, cuts, pastes, deletes or moves it, chooses
+the part around it, adds after it, or changes its look: its size, its
+weight, its alignment and its colour, in colours of its own by Day and
+by Night. The Studio steps aside to the right while you work, so the
+page stays in view. Every change is kept on your device, written in the
+Studio's log with its Undo, held in your saved versions, and laid again
+each time The Forge draws the page. The full page carries Ingenium
+6.8.12, Carpe Diem 1058 and Inkwell 7.52.
+
+New in 672, the build before. The Forge now keeps what it saves under names of its own. It
 was first made from Carpe Diem, and it still kept its work and its
 settings under Carpe Diem's names, so wherever the two were opened from
 one address, each could read and change the other's. On its first start,
@@ -20,7 +31,7 @@ windows talk on a channel of their own. Nothing you see changes, by Day
 or by Night. The full page carries Ingenium 6.8.12, Carpe Diem 1058 and
 Inkwell 7.52.
 
-New in 671, the build before. On the Quiet Screen, the waterfalls of the elven valley and
+New in 671. On the Quiet Screen, the waterfalls of the elven valley and
 of Velaris are now real water, filmed at real falls in Yosemite and in
 the Grand Canyon, and each stands where such a fall would: the great
 falls at the head of their valleys, down a high cliff, and the elven

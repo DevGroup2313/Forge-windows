@@ -7,9 +7,20 @@ See LICENCE.txt. Every distributed copy carries a build marker.
 THE FORGE ON A WINDOWS PC
 =========================
 
-Build 671 (9t03), 2026-12-26. Made by The Forge, 26 December 2026.
+Build 672 (9t04), 2026-12-27. Made by The Forge, 27 December 2026.
 
-New in 671. On the Quiet Screen, the waterfalls of the elven valley and
+New in 672. The Forge now keeps what it saves under names of its own. It
+was first made from Carpe Diem, and it still kept its work and its
+settings under Carpe Diem's names, so wherever the two were opened from
+one address, each could read and change the other's. On its first start,
+672 copies everything saved under the old names to the new ones, once,
+and deletes nothing: your work is all there, and Carpe Diem keeps its
+own. The Forge's built-in apps read the same names as The Forge, and its
+windows talk on a channel of their own. Nothing you see changes, by Day
+or by Night. The full page carries Ingenium 6.8.12, Carpe Diem 1058 and
+Inkwell 7.52.
+
+New in 671, the build before. On the Quiet Screen, the waterfalls of the elven valley and
 of Velaris are now real water, filmed at real falls in Yosemite and in
 the Grand Canyon, and each stands where such a fall would: the great
 falls at the head of their valleys, down a high cliff, and the elven
@@ -23,7 +34,7 @@ the water's mirror is truer. The makers of the films are named in the
 notices. The full page carries Ingenium 6.8.12, Carpe Diem 1058 and
 Inkwell 7.52.
 
-New in 669, the build before. The Guidebook and the About panel are redesigned, as the
+New in 669. The Guidebook and the About panel are redesigned, as the
 owner approved on 25 December 2026: each opens under the Forge's anvil,
 the door's own picture, with the Forge's name, a short line saying what
 the panel holds, and its words in the door's two typefaces. The

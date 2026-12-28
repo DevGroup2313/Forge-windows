@@ -7,9 +7,16 @@ See LICENCE.txt. Every distributed copy carries a build marker.
 THE FORGE ON A WINDOWS PC
 =========================
 
-Build 673 (9t05), 2026-12-27. Made by The Forge, 27 December 2026.
+Build 674 (9t06), 2026-12-28. Made by The Forge, 28 December 2026.
 
-New in 673. The Author Studio has a new room, The page. Point at any
+New in 674. The introduction door now wears The Forge's own colours,
+type and top bar, by Day and by Night, and its own 3D anvil is back at
+its heart: the gold sunburst, the glowing bar, the hammer and the dial,
+which strikes and sparks when pressed as before. On older tablets the
+door now keeps its places too. The full page carries Ingenium 6.8.12,
+Carpe Diem 1058 and Inkwell 7.52.
+
+New in 673, the build before. The Author Studio has a new room, The page. Point at any
 part of The Forge and it lifts; press it, and a bar beside it rewrites
 it where it stands, copies, cuts, pastes, deletes or moves it, chooses
 the part around it, adds after it, or changes its look: its size, its
@@ -20,7 +27,7 @@ Studio's log with its Undo, held in your saved versions, and laid again
 each time The Forge draws the page. The full page carries Ingenium
 6.8.12, Carpe Diem 1058 and Inkwell 7.52.
 
-New in 672, the build before. The Forge now keeps what it saves under names of its own. It
+New in 672. The Forge now keeps what it saves under names of its own. It
 was first made from Carpe Diem, and it still kept its work and its
 settings under Carpe Diem's names, so wherever the two were opened from
 one address, each could read and change the other's. On its first start,

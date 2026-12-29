@@ -564,7 +564,11 @@ jobs:
           $startNote = if ($env:START_NOTE) { $env:START_NOTE } else { 'not measured' }
           # The title names the version and the build, as Inkwell's releases
           # do; the tag and the file name stay the same, so the link never changes.
-          $title = "The Forge $env:APP_STAMP for Windows (build $env:APP_PASS)"
+          # 29 December 2026: named as every app of the family is, "<App> <build> for <device> (<day>)" (her rule: every app downloads
+          # the same way). The stamp, which the installer's version still carries, stays in the notes.
+          $now = (Get-Date).ToUniversalTime()
+          $day = "$($now.Day) $($now.ToString('MMMM', [Globalization.CultureInfo]::InvariantCulture)) $($now.Year)"
+          $title = "The Forge $env:APP_PASS for Windows ($day)"
           $notes = @(
             "The Forge for Windows, build $env:APP_PASS ($env:APP_STAMP). Built $when UTC from branch $env:GITHUB_REF_NAME, commit $($env:GITHUB_SHA.Substring(0,7))."
             ""

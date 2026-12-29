@@ -295,7 +295,13 @@ def save_bytes(win, name, mime, data_b64):
             d = os.path.join(os.path.expanduser("~"), "Downloads")
             if not os.path.isdir(d):
                 d = os.path.expanduser("~")
-            target = os.path.join(d, safe)
+            target = os.path.join(d, safe.lstrip(".") or "download")
+            # 647 (forge_shell_647.py): never over a file already there
+            stem, ext = os.path.splitext(target)
+            n = 2
+            while os.path.exists(target) and n < 1000:
+                target = "%s (%d)%s" % (stem, n, ext)
+                n += 1
         except Exception:
             log_problem("save_bytes: no writable folder")
             return False
@@ -1414,8 +1420,8 @@ class CarpeApi:
             win = webview.create_window(
                 self.APP_TITLES[which],
                 url=self._app_url + "#cd=" + which,
-                width=1050,
-                height=760,
+                width=_room_size()[0],
+                height=_room_size()[1],
                 min_size=(MIN_WIDTH, MIN_HEIGHT),
                 background_color=self.APP_COLORS[which],
                 confirm_close=False,
@@ -1471,6 +1477,189 @@ class CarpeApi:
         return self.focus_app("tabula")
 
 
+# 644 (forge_guard_644.py): the Forge's own address answers the Forge's own window only. pywebview serves the page from
+# 127.0.0.1; a request that names any other host (a page that has pointed its own name at 127.0.0.1) is refused before any
+# file is read.
+def _guard_local_server():
+    try:
+        import webview.http as _wh
+    except Exception:
+        return False
+    b = getattr(_wh, "bottle", None)
+    if b is None or getattr(b.run, "_forge_guard", False):
+        return bool(b)
+    orig = b.run
+
+    def run(app=None, *a, **kw):
+        # the port as pywebview gives it (by name), or in its place (bottle.run(app, server, host, port))
+        port, inner = kw.get("port") or (a[2] if len(a) > 2 else None), app
+
+        def guarded(environ, start_response):
+            host = (environ.get("HTTP_HOST") or "").strip().lower()
+            name = host if host.endswith("]") else host.rsplit(":", 1)[0]
+            # with the port known, the window's own address exactly; were a later pywebview to start its server some
+            # other way, the computer's own name alone (a page that rebinds a name always names its own), never a blank window
+            if (port and host in ("127.0.0.1:%s" % port, "localhost:%s" % port, "[::1]:%s" % port)) or                     (not port and name in ("127.0.0.1", "localhost", "[::1]")):
+                return inner(environ, _forge_no_store(start_response))  # 647 (forge_shell_647b.py)
+            body = b"This address answers only the Forge's own window."
+            start_response("421 Misdirected Request", [("Content-Type", "text/plain; charset=utf-8"),
+                                                       ("Content-Length", str(len(body)))])
+            return [body]
+        return orig(guarded, *a, **kw)   # the app first, in its place, however the rest is given
+    run._forge_guard = True
+    b.run = run
+    return True
+
+
+# ---------------------------------------------------------------------------
+# Pass 667: the window opens at the size it was left at.
+# The owner's words (24 December 2026): "I also want the app's windows to remember
+# the last size that it was set at on my devices and reopen to that same size the
+# same way it is done on Ingenium and Phaistos, please make the fix and apply that
+# same recipe to the other apps such as Carpe Diem, the Forge, Lakay, Lares and etc,.
+# because their windows always open up small and I have to constantly resize it".
+# Ingenium's recipe (ingenium_app.py: _window_file, _window_start, _window_keep), as
+# Lakay Build 39 and Lares 0.16 carry it: window.json, in the app's own folder beside
+# the web view's storage; with no size kept yet, most of the screen.
+_WINDOW_SIZE = {}   # the main window's size: as asked for at this start, then as last kept
+
+
+def _window_file():
+    """window.json, in the app's own folder, beside the web view's storage (as Ingenium keeps it)."""
+    try:
+        d = storage_dir()
+        return os.path.join(os.path.dirname(d), "window.json") if d else None
+    except Exception:
+        return None
+
+
+def _window_start(webview):
+    """The main window's first size: as it was last left, cut to the screen if the screen is
+    smaller; else most of the screen it opens on (86 per cent of it, never smaller than the
+    first size of before, never larger than the screen)."""
+    import json
+    w = h = 0
+    why = "no size kept yet: most of the screen"
+    try:
+        p = _window_file()
+        if p and os.path.isfile(p):
+            with open(p, encoding="utf-8") as fh:
+                o = json.load(fh)
+            w, h = int(o.get("w", 0)), int(o.get("h", 0))
+            if w >= MIN_WIDTH and h >= MIN_HEIGHT:
+                why = "the size it was left at"
+                try:  # a size left on a larger display still fits this one
+                    sc = webview.screens[0]
+                    if w > int(sc.width) or h > int(sc.height):
+                        w, h = min(w, int(sc.width)), min(h, int(sc.height))
+                        why = "the size it was left at, cut to this screen"
+                except Exception:
+                    pass
+            else:
+                w = h = 0
+    except Exception:
+        w = h = 0
+        log_note("window: the size it was left at could not be read (%s)" % (sys.exc_info()[1],))
+    if not w:
+        try:
+            sc = webview.screens[0]
+            w = min(int(sc.width), max(DEFAULT_WIDTH, int(sc.width * 0.86)))
+            h = min(int(sc.height), max(DEFAULT_HEIGHT, int(sc.height * 0.86)))
+        except Exception:
+            w, h, why = DEFAULT_WIDTH, DEFAULT_HEIGHT, "no screen to measure: the first size of before"
+    _WINDOW_SIZE.update(w=w, h=h, start=(w, h))
+    log_note("window: opens at %dx%d (%s)" % (w, h, why))
+    return w, h
+
+
+def _window_keep(window, start=None):
+    """Keeps the main window's size in window.json, a moment after it last changed.
+
+    The size is kept as it is asked for at the next start. On a Mac the size a window reports
+    may take in its title bar, which the size it is opened at does not, so the difference seen
+    as it first shows is taken off; else it would grow at every start. pywebview reports and
+    takes sizes in the same units (points on a Mac, logical pixels on Windows at any display
+    scaling), so a size kept at one start is the size of the next. A window put away in the
+    Dock or the taskbar is never kept, and a change made just before closing is kept as it closes."""
+    import json, threading, time
+    st = {"t": None, "dw": 0, "dh": 0, "last": None, "lock": threading.Lock()}
+
+    def measure():
+        try:
+            if not start or not window.events.shown.wait(20):
+                return
+            time.sleep(0.6)
+            dw, dh = int(window.width) - int(start[0]), int(window.height) - int(start[1])
+            st["dw"], st["dh"] = (dw if 0 <= dw <= 80 else 0), (dh if 0 <= dh <= 80 else 0)
+        except Exception:
+            pass
+    threading.Thread(target=measure, name="window-measure", daemon=True).start()
+
+    def write(w, h):
+        p = _window_file()
+        w, h = int(w) - st["dw"], int(h) - st["dh"]
+        if not p or w < MIN_WIDTH or h < MIN_HEIGHT:   # a minimised window is never kept
+            return
+        try:
+            os.makedirs(os.path.dirname(p), exist_ok=True)
+            tmp = p + ".tmp"
+            with open(tmp, "w", encoding="utf-8") as fh:
+                json.dump({"w": w, "h": h}, fh)
+            os.replace(tmp, p)
+            _WINDOW_SIZE.update(w=w, h=h)
+        except Exception:
+            log_note("window: its size could not be kept in %r (%s)" % (p, sys.exc_info()[1]))
+
+    def save():
+        try:
+            write(window.width, window.height)
+        except Exception:
+            pass
+
+    def on_resized(*a, **_k):
+        try:
+            if len(a) >= 2:
+                st["last"] = (int(a[0]), int(a[1]))
+        except Exception:
+            pass
+        with st["lock"]:
+            if st["t"]:
+                st["t"].cancel()
+            st["t"] = threading.Timer(0.8, save)
+            st["t"].daemon = True
+            st["t"].start()
+
+    def on_closing(*_a, **_k):
+        # the size the last resize reported: asking the window for its size here could wait
+        # on the thread that is closing it
+        with st["lock"]:
+            pending = st["t"] is not None and st["t"].is_alive()
+            if st["t"]:
+                st["t"].cancel()
+        if pending and st["last"]:
+            try:
+                write(*st["last"])
+            except Exception:
+                pass
+    try:
+        window.events.resized += on_resized
+    except Exception:
+        log_note("window: this web view reports no resizing; its size is not remembered")
+    try:
+        window.events.closing += on_closing
+    except Exception:
+        pass
+
+
+def _room_size():
+    """A room's own window opens at the size the main window was last left at (Pass 667);
+    before, it always opened at 1050 by 760."""
+    try:
+        return int(_WINDOW_SIZE["w"]), int(_WINDOW_SIZE["h"])
+    except Exception:
+        return 1050, 760
+
+
 def _make_window(webview, api, app_url, background):
     """The main window, in one place so its creation can be guarded.
 
@@ -1481,20 +1670,262 @@ def _make_window(webview, api, app_url, background):
     before any Python error can be raised, which is why the window died with
     nothing written down.
     """
-    return webview.create_window(
+    _guard_local_server()
+    w, h = _window_start(webview)
+    window = webview.create_window(
         WINDOW_TITLE,
         url=app_url,
-        width=DEFAULT_WIDTH,
-        height=DEFAULT_HEIGHT,
+        width=w,
+        height=h,
         min_size=(MIN_WIDTH, MIN_HEIGHT),
         background_color=background,
         confirm_close=False,
         text_select=True,
         js_api=api,
     )
+    _window_keep(window, (w, h))
+    return window
+
+
+def _guard_bridge_frames():
+    """647 (forge_shell_647.py): on a Mac, answer a call from the page only when it comes from the main frame of the Forge's
+    own page, never from a frame inside it (pywebview's message handler is defined in every frame and does not check)."""
+    if sys.platform != "darwin":
+        return
+    try:
+        import objc
+        from webview.platforms import cocoa as _pc
+        base = _pc.BrowserView.JSBridge
+        if getattr(base, "_forge_guarded", False):
+            return
+
+        class ForgeFrameGuardedJSBridge(base):
+            def userContentController_didReceiveScriptMessage_(self, controller, message):
+                try:
+                    info = message.frameInfo()
+                    if info is None or not info.isMainFrame():
+                        return
+                    origin = info.securityOrigin()
+                    host = str(origin.host() or "") if origin is not None else ""
+                    proto = str(origin.protocol() or "").lower() if origin is not None else ""
+                    # the Forge's own page: from its file, or from pywebview's own address; never a website
+                    if not (host in ("127.0.0.1", "localhost") or proto in ("file", "about") or (proto == "" and host == "")):
+                        return
+                except Exception:
+                    return
+                objc.super(ForgeFrameGuardedJSBridge, self).userContentController_didReceiveScriptMessage_(controller, message)
+
+        ForgeFrameGuardedJSBridge._forge_guarded = True
+        _pc.BrowserView.JSBridge = ForgeFrameGuardedJSBridge
+    except Exception:
+        log_problem("guard of the page's calls to the program could not be set", sys.exc_info())
+
+
+_CARE = {"attached": False, "reloads": [], "told": False, "gpu": 0, "refs": []}
+
+
+def _care_say(text):
+    if not _CARE["told"]:
+        _CARE["told"] = True
+        import threading as _th
+        _th.Thread(target=tell_user, args=(text,), daemon=True).start()
+
+
+def _forge_care_attach(window):
+    """647 (forge_shell_647.py), Windows: listen for the web view's processes stopping. Once, from the first page load (the web
+    view exists by then); the listening itself is set up on the window's own thread."""
+    if _CARE["attached"] or not sys.platform.startswith("win"):
+        return
+    _CARE["attached"] = True
+    try:
+        import time as _t
+        import clr  # noqa: F401  (pythonnet, already loaded by the window)
+        from System import Func, Type
+        from Microsoft.Web.WebView2.Core import CoreWebView2ProcessFailedKind as K
+        form = getattr(window, "native", None)
+        wv = getattr(form, "webview", None) if form is not None else None
+        if wv is None:
+            log_problem("care: the web view could not be reached; a page whose process stops will not come back by itself")
+            return
+
+        def failed(_sender, args):
+            try:
+                kind = args.ProcessFailedKind
+                more = ""
+                try:
+                    more = " (%s, exit code %s)" % (args.Reason, args.ExitCode)
+                except Exception:
+                    pass
+                now = _t.time()
+                if kind == K.RenderProcessExited:
+                    recent = [x for x in _CARE["reloads"] if now - x < 120]
+                    if len(recent) >= 3:
+                        log_note("page: its process stopped again%s, after three new starts in two minutes; left as it is" % more)
+                        _care_say("The Forge's page stopped working several times in a row.\n\nYour work is saved as you go. "
+                                  "Please close The Forge and open it again.\n\nDetails were written to:\n  %s" % crash_log_path())
+                        return
+                    recent.append(now)
+                    _CARE["reloads"] = recent
+                    log_note("page: its process stopped%s; the page is loaded again" % more)
+                    wv.CoreWebView2.Reload()
+                elif kind == K.RenderProcessUnresponsive:
+                    log_note("page: its process is not answering%s; left to finish what it is doing" % more)
+                elif kind == K.GpuProcessExited:
+                    _CARE["gpu"] += 1
+                    log_note("graphics: the graphics process stopped%s (%d this run)" % (more, _CARE["gpu"]))
+                    path = _safe_graphics_file()
+                    if _CARE["gpu"] >= 2 and not os.path.isfile(path) and _remember_safe_graphics(path, 1):
+                        log_note("graphics: safe graphics kept for the next start (%s)" % path)
+                elif kind == K.BrowserProcessExited:
+                    log_note("web view: its own process stopped%s; the window cannot show the page until The Forge is opened again" % more)
+                    _care_say("The Forge's window stopped working (its web view closed).\n\nYour work is saved as you go. "
+                              "Please close The Forge and open it again.")
+                else:
+                    log_note("web view: a helper process stopped (%s)%s" % (kind, more))
+            except BaseException:
+                log_problem("care: a stopped process could not be handled", sys.exc_info())
+
+        def attach():
+            core = wv.CoreWebView2
+            if core is None:
+                log_problem("care: the web view is not ready; a page whose process stops will not come back by itself")
+                return None
+            core.ProcessFailed += failed
+            _CARE["refs"].append(failed)
+            ver = ""
+            try:
+                ver = str(core.Environment.BrowserVersionString)
+            except Exception:
+                pass
+            log_note("care: listening for the page's processes stopping (web view %s)" % (ver or "version unknown"))
+            return None
+        form.Invoke(Func[Type](attach))
+    except BaseException:
+        log_problem("care: could not listen to the web view", sys.exc_info())
+
+
+def _forge_no_store(start_response):
+    """647 (forge_shell_647b.py): every answer from the Forge's own address says it is not to be kept."""
+    def sr(status, headers, exc_info=None):
+        keep = [(k, v) for (k, v) in headers if k.lower() not in ("cache-control", "expires", "pragma", "etag", "last-modified")]
+        keep += [("Cache-Control", "no-store, max-age=0"), ("Pragma", "no-cache"), ("Expires", "0")]
+        if exc_info is not None:
+            return start_response(status, keep, exc_info)
+        return start_response(status, keep)
+    return sr
+
+
+def _page_build(path):
+    """The build the Forge's page names (window.CD_BUILD's pass and stamp), read from the file, or ''."""
+    import re as _re
+    try:
+        with open(path, "rb") as fh:
+            data = fh.read()
+        m = _re.search(rb'window\.CD_BUILD=\{date:"[^"]*",pass:"(\d+)",stamp:"([^"]*)"', data)
+        return (m.group(1) + b" " + m.group(2)).decode("ascii", "replace") if m else ""
+    except Exception:
+        return ""
+
+
+def _forget_old_pages(app_html):
+    """647 (forge_shell_647b.py): the first time a build starts, the web view's cache of pages is emptied, so the window shows
+    this build's page and not one kept from an earlier build at the same address. The work (local storage, the databases) is
+    never touched."""
+    build = _page_build(app_html)
+    store = storage_dir()
+    if not build or not store:
+        return
+    note = os.path.join(os.path.dirname(store), "page_build.txt")
+    try:
+        with open(note, encoding="utf-8") as fh:
+            before = fh.read().strip()
+    except Exception:
+        before = ""
+    if before == build:
+        return
+    emptied = False
+    try:
+        if sys.platform == "darwin":
+            import time as _t
+            import WebKit
+            from Foundation import NSDate, NSRunLoop, NSSet
+            kinds = NSSet.setWithArray_([WebKit.WKWebsiteDataTypeDiskCache, WebKit.WKWebsiteDataTypeMemoryCache])
+            done = {"ok": False}
+
+            def _done():
+                done["ok"] = True
+            WebKit.WKWebsiteDataStore.defaultDataStore().removeDataOfTypes_modifiedSince_completionHandler_(
+                kinds, NSDate.dateWithTimeIntervalSince1970_(0), _done)
+            end = _t.time() + 5
+            while not done["ok"] and _t.time() < end:
+                NSRunLoop.currentRunLoop().runUntilDate_(NSDate.dateWithTimeIntervalSinceNow_(0.05))
+            emptied = done["ok"]
+        elif sys.platform.startswith("win"):
+            import shutil as _sh
+            for rel in (("EBWebView", "Default", "Cache"), ("EBWebView", "Default", "Code Cache")):
+                p = os.path.join(store, *rel)
+                if os.path.isdir(p):
+                    _sh.rmtree(p, ignore_errors=True)
+            emptied = True
+    except Exception:
+        log_problem("page cache: could not be emptied", sys.exc_info())
+    log_note("page: build %s starts (the build before: %s); the web view's cache of pages %s"
+             % (build, before or "none noted", "emptied" if emptied else "NOT emptied"))
+    if emptied:
+        try:
+            with open(note, "w", encoding="utf-8") as fh:
+                fh.write(build)
+        except Exception:
+            pass
+
+
+def _forge_web_links_only(app_html):
+    """648 (forge_shell_648.py): the system is asked to open only a web address (http or https), or the Forge's own page."""
+    import re as _re
+    try:
+        import webbrowser as _wb
+    except Exception:
+        return
+    if getattr(_wb.open, "_forge_web_only", False):
+        return
+    own = ""
+    try:
+        import pathlib as _pl
+        own = _pl.Path(app_html).as_uri() if app_html else ""
+    except Exception:
+        own = ""
+
+    def _only_web(fn):
+        def opener(url, *a, **k):
+            u = str(url or "").strip()
+            if not (_re.match(r"(?i)^https?://[^\s\x00-\x1f]+$", u) or (own and u == own)):
+                log_note("links: %r was not handed to the system (only web addresses, http and https, are opened)" % u[:160])
+                return False
+            return fn(u, *a, **k)
+        opener._forge_web_only = True
+        return opener
+    for name in ("open", "open_new", "open_new_tab"):
+        if hasattr(_wb, name):
+            setattr(_wb, name, _only_web(getattr(_wb, name)))
+
+
+APP_USER_MODEL_ID = "com.yannieforest.theforge"
+
+
+def _own_taskbar_identity():
+    """649 (forge_shell_649.py): the Forge's own identity on Windows (its AppUserModelID), set before any window, so its taskbar
+    button, its pins and its Start menu entry are its own, even when it runs from the kit's script as pythonw.exe."""
+    if not sys.platform.startswith("win"):
+        return
+    try:
+        import ctypes
+        ctypes.windll.shell32.SetCurrentProcessExplicitAppUserModelID(APP_USER_MODEL_ID)
+    except Exception as exc:
+        log_note("taskbar identity: not set (%s)" % (exc,))
 
 
 def main():
+    _own_taskbar_identity()
     # 9s57: one copy at a time. First of all, and before the session mark is
     # read or written: a second click brings the open window forward and ends.
     if _another_copy_is_open():
@@ -1523,6 +1954,11 @@ def main():
     # graphics on for this PC (_prepare_windows_graphics), and a real failure
     # to draw the window is still handled below, by the error it raises.
     _gfx_args, _gfx_soft = _prepare_windows_graphics(_prior)
+    try:
+        _forget_old_pages(app_html)  # 647 (forge_shell_647b.py)
+        _forge_web_links_only(app_html)  # 648 (forge_shell_648.py)
+    except Exception:
+        log_problem("page cache: the check failed", sys.exc_info())
     log_problem("start: locating the window component")
     try:
         import webview  # pywebview
@@ -1623,6 +2059,8 @@ def main():
         log_problem("could not watch the window closing")
     try:
         window.events.loaded += _page_loaded
+        window.events.loaded += lambda *_a, **_k: _forge_care_attach(window)  # 647 (forge_shell_647.py)
+        _guard_bridge_frames()
     except Exception:
         pass
     # 9s57: how long the start takes, in the log on every start: the window

@@ -7,9 +7,18 @@ See LICENCE.txt. Every distributed copy carries a build marker.
 THE FORGE ON A WINDOWS PC
 =========================
 
-Build 675 (9t07), 2026-12-29. Made by The Forge, 29 December 2026.
+Build 676 (9t08), 2026-12-30. Made by The Forge, 30 December 2026.
 
-New in 675. The Quiet Screen's sky is now a real photograph of fair-
+New in 676. Tabula no longer flashes a pale band at the foot of the page
+while you type: the page and the grey around it keep their height from
+one key to the next, in the Forge's own Tabula and in the Carpe Diem it
+carries. By Night, Tabula's status bar, Imago's ribbon, tabs, boxes and
+dividers, Abacus's formula examples and sheet tab, Scriba's language box
+and Fontes's bibliography bar are dark and clear; by Day, every label
+reads clearly, and a room opened in its own window keeps Night. The full
+page carries Ingenium 6.8.12, Carpe Diem 1058 and Inkwell 7.52.
+
+New in 675, the build before. The Quiet Screen's sky is now a real photograph of fair-
 weather clouds, sharp and drifting slowly. By Night its clouds are lit
 by the moon, pass in front of it and hide the stars behind them. In the
 Quiet Screen's panel, under Sky, Day sky lets you choose The Forge's own
@@ -17,7 +26,7 @@ sky colours or the photograph's true colours. Showers and rain still
 cover it with an overcast sky. The full page carries Ingenium 6.8.12,
 Carpe Diem 1058 and Inkwell 7.52.
 
-New in 674, the build before. The introduction door now wears The Forge's own colours,
+New in 674. The introduction door now wears The Forge's own colours,
 type and top bar, by Day and by Night, and its own 3D anvil is back at
 its heart: the gold sunburst, the glowing bar, the hammer and the dial,
 which strikes and sparks when pressed as before. On older tablets the

@@ -7,9 +7,24 @@ See LICENCE.txt. Every distributed copy carries a build marker.
 THE FORGE ON A WINDOWS PC
 =========================
 
-Build 677 (9t09), 2027-01-01. Made by The Forge, 1 January 2027.
+Build 678 (9t10), 2027-01-01. Made by The Forge, 1 January 2027.
 
-New in 677. On the Quiet Screen, the elven valley's middle waterfall
+New in 678. The apps The Forge carries are at their newest builds:
+Ingenium, whose 3D heads and instruments are now all in one gold, with
+silver to choose in each head's panel, and Carpe Diem and Inkwell.
+Together they are now larger than GitHub keeps in one file, so every
+repository keeps The Forge as its Mac project has kept it since 644: the
+quick page, with the apps beside it in the folder the_forge_parts, a
+part longer than 90 MB kept in pieces, and parts.json naming the length
+and fingerprint of each. Each device's build checks every piece and
+makes from them what its app needs, so The Forge opens and works as
+before on every device. The library now knows a page of The Forge by the
+Forge's own section in it, no longer by those words written anywhere in
+a page: Ingenium's newest build names them in its own code, and its copy
+was being refused. The full page carries Ingenium 9.18, Carpe Diem 1123
+and Inkwell 7.58.
+
+New in 677, the build before. On the Quiet Screen, the elven valley's middle waterfall
 slants again, as it was first made, in its own place, and now has its
 pair beside it, slanting the same way: each pours from the cliff's own
 edge and widens as it falls, behind the bridge, which stays steady; two
@@ -18,7 +33,7 @@ quieter too: by Night moonlit stone, their windows lit low and amber, as
 lamps and candles; by Day old ivory stone. The full page carries
 Ingenium 6.8.12, Carpe Diem 1058 and Inkwell 7.52.
 
-New in 676, the build before. Tabula no longer flashes a pale band at the foot of the page
+New in 676. Tabula no longer flashes a pale band at the foot of the page
 while you type: the page and the grey around it keep their height from
 one key to the next, in the Forge's own Tabula and in the Carpe Diem it
 carries. By Night, Tabula's status bar, Imago's ribbon, tabs, boxes and

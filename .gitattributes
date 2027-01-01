@@ -5,3 +5,5 @@
 *.json -text
 # The installer script is kept as committed.
 *.iss -text
+# 678: the apps the Forge carries, kept beside the page in parts, byte for byte
+the_forge_parts/** -text

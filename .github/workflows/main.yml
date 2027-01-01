@@ -121,6 +121,11 @@ jobs:
         # where it was. quick_split.py checks that putting them back gives the_forge.html exactly.
         run: |
           Set-Location $env:PROJ
+          # 678: the repository keeps the quick page with the apps beside it in parts (the_forge_parts, forge_parts.py), as GitHub
+          # keeps no file over 100 MiB; the full page is made from them first, every piece checked by its length and fingerprint,
+          # and the steps below read it as before
+          python forge_parts.py join the_forge.html the_forge_parts the_forge.html
+          if ($LASTEXITCODE -ne 0) { Write-Error "The full page could not be made from the quick page and its parts."; exit 1 }
           if (Test-Path quick) { Remove-Item quick -Recurse -Force }
           python quick_split.py split the_forge.html quick
           if ($LASTEXITCODE -ne 0) { Write-Error "The quick page could not be made from the_forge.html."; exit 1 }
@@ -460,7 +465,7 @@ jobs:
           Zip $env:PROGRAM_DIR "$env:OUT\$env:FOLDER_ZIP"
           $copy = Join-Path $env:RUNNER_TEMP 'project-copy\Windows project'
           New-Item -ItemType Directory -Force -Path $copy | Out-Null
-          Get-ChildItem -Force $env:PROJ | Where-Object { $_.Name -notin @('.git', 'dist', 'build', '__pycache__', 'quick') } | Copy-Item -Destination $copy -Recurse -Force
+          Get-ChildItem -Force $env:PROJ | Where-Object { $_.Name -notin @('.git', 'dist', 'build', '__pycache__', 'quick', 'the_forge_parts') } | Copy-Item -Destination $copy -Recurse -Force
           Zip $copy "$env:OUT\project-as-packaged.zip"
           exit 0
 

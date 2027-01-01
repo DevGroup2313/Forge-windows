@@ -7,9 +7,18 @@ See LICENCE.txt. Every distributed copy carries a build marker.
 THE FORGE ON A WINDOWS PC
 =========================
 
-Build 676 (9t08), 2026-12-30. Made by The Forge, 30 December 2026.
+Build 677 (9t09), 2027-01-01. Made by The Forge, 1 January 2027.
 
-New in 676. Tabula no longer flashes a pale band at the foot of the page
+New in 677. On the Quiet Screen, the elven valley's middle waterfall
+slants again, as it was first made, in its own place, and now has its
+pair beside it, slanting the same way: each pours from the cliff's own
+edge and widens as it falls, behind the bridge, which stays steady; two
+more falls stand further along the cliffs. The valley's houses are
+quieter too: by Night moonlit stone, their windows lit low and amber, as
+lamps and candles; by Day old ivory stone. The full page carries
+Ingenium 6.8.12, Carpe Diem 1058 and Inkwell 7.52.
+
+New in 676, the build before. Tabula no longer flashes a pale band at the foot of the page
 while you type: the page and the grey around it keep their height from
 one key to the next, in the Forge's own Tabula and in the Carpe Diem it
 carries. By Night, Tabula's status bar, Imago's ribbon, tabs, boxes and
@@ -18,7 +27,7 @@ and Fontes's bibliography bar are dark and clear; by Day, every label
 reads clearly, and a room opened in its own window keeps Night. The full
 page carries Ingenium 6.8.12, Carpe Diem 1058 and Inkwell 7.52.
 
-New in 675, the build before. The Quiet Screen's sky is now a real photograph of fair-
+New in 675. The Quiet Screen's sky is now a real photograph of fair-
 weather clouds, sharp and drifting slowly. By Night its clouds are lit
 by the moon, pass in front of it and hide the stars behind them. In the
 Quiet Screen's panel, under Sky, Day sky lets you choose The Forge's own

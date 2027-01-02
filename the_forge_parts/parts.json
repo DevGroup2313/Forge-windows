@@ -2,12 +2,12 @@
  "format": "forge-parts",
  "limit": 90000000,
  "page": {
-  "size": 243543440,
-  "sha256": "3d10715014bb6b28b825130dc0cdc35fdcc5da4fa102c3c1fa600aec42e02ae5"
+  "size": 243544143,
+  "sha256": "6fe468cb0cf563483690ba432e9097a08dd35fc79c286e718d9ccaacdcdec6b3"
  },
  "quick": {
-  "size": 33099306,
-  "sha256": "c2648bb8e809c2cf3a3052f1c7d89947a006cf1abbe5eb5ec33b2a5f80c4b412"
+  "size": 33099769,
+  "sha256": "ac4c3db2a3ace42eefcbc5abd92ce0d14a606899d47e6e38d9085672cb4d436c"
  },
  "parts": [
   {
@@ -41,13 +41,13 @@
   },
   {
    "id": "forge-bi-self",
-   "size": 11283604,
-   "sha256": "0ff54e56188c4ca608c9ade7a2492aa051cc87413338035a5b81b12dc7812046",
+   "size": 11283844,
+   "sha256": "56ffbc6f0c879669a26ac4322e910550a5cdb85a622abffd75ca4a6007f29157",
    "pieces": [
     {
      "name": "forge-bi-self.txt",
-     "size": 11283604,
-     "sha256": "0ff54e56188c4ca608c9ade7a2492aa051cc87413338035a5b81b12dc7812046"
+     "size": 11283844,
+     "sha256": "56ffbc6f0c879669a26ac4322e910550a5cdb85a622abffd75ca4a6007f29157"
     }
    ]
   },

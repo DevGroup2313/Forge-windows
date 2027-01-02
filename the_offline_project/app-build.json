@@ -1,9 +1,9 @@
 {
  "app": "The Offline Project",
- "build": "19",
- "date": "2027-01-01",
- "files": 106,
- "bytes": 328389596,
- "hall_sha256": "d3dd6ab37a0c634543e341e31a46538cb623c575a9a34c2126ddcff35062188d",
+ "build": "20",
+ "date": "2027-01-02",
+ "files": 111,
+ "bytes": 383121901,
+ "hall_sha256": "7f5b3a41aa3d9ad1255207263e97b5cba19d137b2ea37bd2babdb6ee3d9ee02c",
  "forge_parts": 23
 }

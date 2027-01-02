@@ -7,9 +7,20 @@ See LICENCE.txt. Every distributed copy carries a build marker.
 THE FORGE ON A WINDOWS PC
 =========================
 
-Build 680 (9t12), 2027-01-02. Made by The Forge, 2 January 2027.
+Build 681 (9t13), 2027-01-02. Made by The Forge, 2 January 2027.
 
-New in 680. Ingenium's copy inside The Forge is now Ingenium 9.18
+New in 681. The Forge now carries Ingenium 9.19, lean: in it The Offline
+Project stands among her apps on every page, in every language, with its
+own Author Studio, and its library holds The Forge 679 and its
+demonstration. Ingenium 9.19's page is larger than one record of a
+Chromium device's storage can hold (the Windows, Fire and Android apps),
+so The Forge's library now keeps a page that large in pieces, and reads
+it back whole. The Offline Project beside the page is build 20, whose
+Ingenium room opens Ingenium 9.19's committee demo. The full page
+carries Ingenium 9.19, Carpe Diem 1123, Inkwell 7.58 and Clavis 224, and
+beside it The Offline Project 20, whole.
+
+New in 680, the build before. Ingenium's copy inside The Forge is now Ingenium 9.18
 exactly as Ingenium released it. The copy that 678 and 679 carried was
 made before that release and had one fault: once Vesta's hourglass had
 been drawn on Ingenium's Focus page, no other page of Ingenium would
@@ -21,7 +32,7 @@ one beside it. Everything 679 brought is as it was. The full page
 carries Ingenium 9.18, Carpe Diem 1123, Inkwell 7.58 and Clavis 224, and
 beside it The Offline Project 19, whole.
 
-New in 679, the build before. The Forge now carries Clavis 224 beside Carpe Diem, Inkwell
+New in 679. The Forge now carries Clavis 224 beside Carpe Diem, Inkwell
 and Ingenium, and The Offline Project whole: its hall, its five rooms
 and its own Author Studio, with Strict and Flexible editing, in every
 language. Both are in the Editor's switch, each with its own seal by Day

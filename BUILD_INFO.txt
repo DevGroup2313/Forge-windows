@@ -1,17 +1,17 @@
 The Forge
 Build: 2027-01-02
-Pass: 680
-Stamp: 9t12
+Pass: 681
+Stamp: 9t13
 Copyright (c) 2026 Yannie D. Forest. All rights reserved.
 NO LICENCE IS GRANTED.
 
 Fingerprints (SHA-256). A copy whose fingerprint differs is not the owner's release (LICENCE.txt):
-  257a911023c672b863586678ffffbf9ef8390ace927bf8bbb3c6a913bb082876  the_forge.html (33099836 bytes)
+  0cb91068a7dc0d5dc4330cb827187ac721905c5548bf3708a6db62b2855f9b7d  the_forge.html (33101668 bytes)
   bd8668936f32e969924f0015afb7f017d2b3f0b92453e690d895d51816e1436b  the_forge_parts/forge-bi-cd.txt (80651204 bytes)
   dbf906cd0a16e68617a501709d2a4237f724ba60fa14a9b7d629d94dc5f10aef  the_forge_parts/forge-bi-clavis.txt (5179288 bytes)
-  42f1e5cca34a1a16ae34ad89c73bd10ef26e7764362596acba2db07de04d3e41  the_forge_parts/forge-bi-ingenium.1.txt (90000000 bytes)
-  f43336a91861275990be99a5398a33c0cab0caf847b28703aeead3950f07fde8  the_forge_parts/forge-bi-ingenium.2.txt (23544956 bytes)
+  d07a4cdc2dc3a0c0f003375edd59ed9155a7b67ecb97fc5c88c30da7028721d9  the_forge_parts/forge-bi-ingenium.1.txt (90000000 bytes)
+  b0dcf0226a38ee19152337fb72d00f13628128395a0616496b28c320fc31fb65  the_forge_parts/forge-bi-ingenium.2.txt (24743236 bytes)
   1a01e66baa291203b30d073e0b9c7963c0f202e13edc9af661d201f5deffaea0  the_forge_parts/forge-bi-inkwell.txt (2142292 bytes)
-  e14dd272444b8474304294813918274064a47673dff800b0badbfbed87b64481  the_forge_parts/forge-bi-self.txt (11283888 bytes)
-  1c9e8fd16b7b5f67869b91f7d32434d7d25f19ae5ceb817c8fc9b722c54ebf78  the_forge_parts/parts.json (2005 bytes)
-  e96982a9b043f519b11fa4847930e4269e3ebe6d379eefed9438a4ef9a2a66e5  the_offline_project/op_files.json (14898 bytes)
+  6866a0c50346647e9077ed04fce0f60e49afdb2c035d1be3582fe55008331ac7  the_forge_parts/forge-bi-self.txt (11284600 bytes)
+  da07fd274655c81d7bd3e748b3b6cd20518dccd4e28ee5025cf902e1189b0d1d  the_forge_parts/parts.json (2005 bytes)
+  92a1e378de7e7f73e94c29bb26bf18afbe462e917a168daa52cd3b7b7dcfdce5  the_offline_project/op_files.json (15647 bytes)

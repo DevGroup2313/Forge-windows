@@ -6,12 +6,12 @@ Copyright (c) 2026 Yannie D. Forest. All rights reserved.
 NO LICENCE IS GRANTED.
 
 Fingerprints (SHA-256). A copy whose fingerprint differs is not the owner's release (LICENCE.txt):
-  97ea0ccdcdfe9db3d86decf39c541f75647186b1159b03b5efdf2f4ae3f8b0eb  the_forge.html (33045990 bytes)
+  c2648bb8e809c2cf3a3052f1c7d89947a006cf1abbe5eb5ec33b2a5f80c4b412  the_forge.html (33099306 bytes)
   bd8668936f32e969924f0015afb7f017d2b3f0b92453e690d895d51816e1436b  the_forge_parts/forge-bi-cd.txt (80651204 bytes)
   dbf906cd0a16e68617a501709d2a4237f724ba60fa14a9b7d629d94dc5f10aef  the_forge_parts/forge-bi-clavis.txt (5179288 bytes)
   e3184f60bf9b151cce101c0cc77cc21ba333d76c25fd766df8f6d0cdad71bd3b  the_forge_parts/forge-bi-ingenium.1.txt (90000000 bytes)
   a207c50856350d0387da95dea3eeb703b6d22b5842085d835242572ddd351751  the_forge_parts/forge-bi-ingenium.2.txt (21187988 bytes)
   1a01e66baa291203b30d073e0b9c7963c0f202e13edc9af661d201f5deffaea0  the_forge_parts/forge-bi-inkwell.txt (2142292 bytes)
-  1a074d52232929ad5ddef86b015097623e95e8d699173c56b98d843d56d2e813  the_forge_parts/forge-bi-self.txt (11229408 bytes)
-  1d660de0163952f0ed9d6aeca84b409cec2f3f36c6e00f14cdfc0c85b751ab9b  the_forge_parts/parts.json (2005 bytes)
+  0ff54e56188c4ca608c9ade7a2492aa051cc87413338035a5b81b12dc7812046  the_forge_parts/forge-bi-self.txt (11283604 bytes)
+  75b9a0611a0f9c5db5a1b141a0eb598710001be36496281ff53d3067a43bf17b  the_forge_parts/parts.json (2005 bytes)
   e96982a9b043f519b11fa4847930e4269e3ebe6d379eefed9438a4ef9a2a66e5  the_offline_project/op_files.json (14898 bytes)

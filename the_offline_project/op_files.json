@@ -1,0 +1,542 @@
+{
+"format": "forge-offline-project",
+"build": "19",
+"files": [
+{
+"path": "app-build.json",
+"size": 212,
+"sha256": "387aa338bc21384a0f6f13906502d7ec74c28cf5aa7a1ef227d86d5166420dcf"
+},
+{
+"path": "index.html",
+"size": 2179944,
+"sha256": "bdb6b38c3b193569388850cc49a3ea98a10102d702933b8f9adf970f72dd2774"
+},
+{
+"path": "manifest.webmanifest",
+"size": 826,
+"sha256": "7bf2b0478c74199223be264bc4eca726291d0c724636b5406529d51822443992"
+},
+{
+"path": "apps/carpe-diem.html",
+"size": 43672401,
+"sha256": "f5120683aaf7177e8984b8ad6d311057902121a58ddb9c87fa9d2f95254d0d1e"
+},
+{
+"path": "apps/clavis.html",
+"size": 28786050,
+"sha256": "66aaac82fe5f611c82716c22fa94d50926a633dc1c92b78b16f42c706708a934"
+},
+{
+"path": "apps/ingenium.html",
+"size": 73687482,
+"sha256": "1668ee66bb74d6a8057e34cbce9c186c4f1fe33b1f298cdffe3044f368db3207"
+},
+{
+"path": "apps/inkwell.html",
+"size": 4389835,
+"sha256": "2c8a2df51c6cd15d2403077ebba65d4bfe40ea23eafb0f10d2869fec962faabe"
+},
+{
+"path": "apps/the-forge.html",
+"size": 4302,
+"sha256": "51cb6f9434b7ae20c136b96d4b9c9497c5fec79fd1e317d7017e4c7875b7f769"
+},
+{
+"path": "apps/the-forge.part1.js",
+"size": 7158181,
+"sha256": "2b4872849c0cdce44fa4c2990930b135d8482dc4103cd589bb9e5d2039aa3c08"
+},
+{
+"path": "apps/the-forge.part10.js",
+"size": 6720611,
+"sha256": "106b155ba94eda34f4979e574c1c18f03ea88ba90ab09b49a6572ea5a9c70efa"
+},
+{
+"path": "apps/the-forge.part11.js",
+"size": 6720612,
+"sha256": "0c043202330beba28b736f057dc37cd0d489621a59fde9e163d40deb83ebf8a9"
+},
+{
+"path": "apps/the-forge.part12.js",
+"size": 6720612,
+"sha256": "452698cb46bc280e4cfb70c0617d54d771ecad147635f24bab0507decc9ae16a"
+},
+{
+"path": "apps/the-forge.part13.js",
+"size": 6720612,
+"sha256": "fdb74b3813dae2e9d766938e6d7001c7d15ab7b162b7331008c80ef19969520c"
+},
+{
+"path": "apps/the-forge.part14.js",
+"size": 6720617,
+"sha256": "3a9479b3d69bc065f64af7c06da1b96b01fffe5ad6beabb5643029fbd5f559b8"
+},
+{
+"path": "apps/the-forge.part15.js",
+"size": 6720612,
+"sha256": "f798fc9675803cfc42956ed51758e2e39433213b341f519cc1588d30294a6336"
+},
+{
+"path": "apps/the-forge.part16.js",
+"size": 6720612,
+"sha256": "1fcaa1993094b795a87bd6b650c18903540f13c7e78280696f197db9b9c2a4cf"
+},
+{
+"path": "apps/the-forge.part17.js",
+"size": 6720612,
+"sha256": "acfd38092fb614880ee2b364c60232fa53a98b607847a3e6ffbf3c9476701fe7"
+},
+{
+"path": "apps/the-forge.part18.js",
+"size": 6720612,
+"sha256": "5ae13dd0f8acbd2d4ac77f6b53c65c4f5a811b26648ccb37b18ab8c54fe04573"
+},
+{
+"path": "apps/the-forge.part19.js",
+"size": 6720612,
+"sha256": "f7b848d258b7c3666702e6e5e33b25021519e1b2ff3f4a4d09664bb3005cc159"
+},
+{
+"path": "apps/the-forge.part2.js",
+"size": 6820000,
+"sha256": "7f4b4b5757e4c79de10d8dd045c55bfc1c97150f42e5d3bbe07e1c5fbfb16b96"
+},
+{
+"path": "apps/the-forge.part20.js",
+"size": 6720622,
+"sha256": "28ae8543bd012f2c90305fc94ef7b60dfd6bf4ab4f602e4f6dccf261f5390725"
+},
+{
+"path": "apps/the-forge.part21.js",
+"size": 6720612,
+"sha256": "4c72c3dec00e6b365c4ead23789100d06971aa8897cf46d9d5f61a701d6a89ad"
+},
+{
+"path": "apps/the-forge.part22.js",
+"size": 6720612,
+"sha256": "ee43fd180f1c6c9f1d06c38dd94b24ccec0851ee41f97ef2e9241702b04e97ae"
+},
+{
+"path": "apps/the-forge.part23.js",
+"size": 6720908,
+"sha256": "d00f69e88cbeea0cfc885df523c1327a14063c9715087fa3a7dda427050c6e52"
+},
+{
+"path": "apps/the-forge.part3.js",
+"size": 6729884,
+"sha256": "a40c6823c72a72ae334dcf2b76a58def4bae1935eea371af94f6832cf03d9808"
+},
+{
+"path": "apps/the-forge.part4.js",
+"size": 6720877,
+"sha256": "d8f21b8542a9743b58e447f68ed2f223a831713380ed0332d98c46333f5851ff"
+},
+{
+"path": "apps/the-forge.part5.js",
+"size": 6740873,
+"sha256": "703b4e53ddd69972ef9ed4a7eab13d57a5dc71413681162b6047602a8ba30c8a"
+},
+{
+"path": "apps/the-forge.part6.js",
+"size": 6720611,
+"sha256": "0874384fad791e032907c78a0fe740eea50475a9d997a1ffa31cc94923deb0a8"
+},
+{
+"path": "apps/the-forge.part7.js",
+"size": 6720611,
+"sha256": "51543e28f2fc49f4dd4a7a81550490ddf8742196d6a50d01e7fe872b327696f3"
+},
+{
+"path": "apps/the-forge.part8.js",
+"size": 6720611,
+"sha256": "fba469566e8535980a28d6ca67e7b25cba07bdb98b2cc07b3277f6d6b0b8fba7"
+},
+{
+"path": "apps/the-forge.part9.js",
+"size": 6720611,
+"sha256": "74146a2e67e441bc2cf6d076b4f1390e2b2e258141c8ebec7852d488eab1195d"
+},
+{
+"path": "apps/vendor/GECTOR-LICENCE.txt",
+"size": 10461,
+"sha256": "a5ce6d5266a4310ad8244e3c3ab57915a614bce8023793c89e33ab4d71c4d704"
+},
+{
+"path": "apps/vendor/PDFJS-LICENCE.txt",
+"size": 10328,
+"sha256": "bc2ec8266e1a96bd9122a143e86a42bbcff38dd9808b4d84d8ebc11d70be41aa"
+},
+{
+"path": "apps/vendor/SCOWL-LICENCE.txt",
+"size": 11918,
+"sha256": "7354e02b7e045255e55dcdfd4f3b4a425899aeabad2a92c62f36570044c3882d"
+},
+{
+"path": "apps/vendor/WORDNET-LICENCE.txt",
+"size": 1625,
+"sha256": "7731175a77952e259390b496fab905e57118b8d19ad3a8383c67eee724ff443f"
+},
+{
+"path": "apps/vendor/citeproc.js",
+"size": 967814,
+"sha256": "892a6e2ea723edeaddf594db9f782001075bcccfe2dff7a9cd0e20ee8f1bc98c"
+},
+{
+"path": "apps/vendor/pdf.min.js",
+"size": 377116,
+"sha256": "978fd1b2d134a98e98966186a97777bebf87d8e770dadab1ece3687e21a5aa6c"
+},
+{
+"path": "apps/vendor/pdf.worker.min.js",
+"size": 1133660,
+"sha256": "38cde5311957b86bc3669f93e7d2566de333a90055ed6635bef60d9bf00e96f2"
+},
+{
+"path": "apps/vendor/scowl-words.txt",
+"size": 2646933,
+"sha256": "7ac7d247e973000c1f9b157a6bd72738592f7f9f5d854596647ac88c80cf4b4b"
+},
+{
+"path": "apps/vendor/verb-form-vocab.txt",
+"size": 4390076,
+"sha256": "5906804ec8a1acd8cbfc2918522bf429ce5edded8bbc46ffc2be861d280d3abf"
+},
+{
+"path": "apps/vendor/wordnet-lex.txt",
+"size": 5277427,
+"sha256": "b1296d8a69411e4880b0741cff633d63871c1ebe9722822d6f9046e71cc4a079"
+},
+{
+"path": "apps/vendor/csl/CITEPROC-LICENCE.txt",
+"size": 1017,
+"sha256": "b96ca8e1716f93449b480083c7510c18d129fa9afa4644d62c6347c06177ce30"
+},
+{
+"path": "apps/vendor/csl/STYLES-LICENCE.txt",
+"size": 465,
+"sha256": "02af8e765f707d8494eecb39d5844dd3fc48239aa70571ff6ca834581eca11c4"
+},
+{
+"path": "apps/vendor/csl/apa.csl",
+"size": 85817,
+"sha256": "3917def5fc951b104d64216c3373096042368b9704ba269ca83c14ebaba889fc"
+},
+{
+"path": "apps/vendor/csl/chicago-author-date.csl",
+"size": 167761,
+"sha256": "002fade78d7e4fe9d42936a16b43a8066b097013f6255df40b1bfba6631eff9b"
+},
+{
+"path": "apps/vendor/csl/chicago-notes-bibliography.csl",
+"size": 242663,
+"sha256": "4b6be4bceaf8f3c31b49331c9f9e38c977f666d6ab80e19a2ac8482c7511abeb"
+},
+{
+"path": "apps/vendor/csl/harvard-cite-them-right.csl",
+"size": 10569,
+"sha256": "0ca3d2c7c881cd98cdd81098b5349f5921edf430498aa9a5a41918621cf7cc45"
+},
+{
+"path": "apps/vendor/csl/ieee.csl",
+"size": 17587,
+"sha256": "b4c7619fc16c45a31e4cc3271eab94ffe83192d3b4c7fc729470a3b459448de3"
+},
+{
+"path": "apps/vendor/csl/locales-en-GB.xml",
+"size": 32644,
+"sha256": "e4a1fed9cec04b5fed5e9027b4055925cd4d8f7c9fe233eb0ceca6d4be3999f6"
+},
+{
+"path": "apps/vendor/csl/locales-en-US.xml",
+"size": 32649,
+"sha256": "ac864c7c21166b4390d82c31792cdc509400727fa0060b43d8aa17e07f9cb079"
+},
+{
+"path": "apps/vendor/csl/mhra-notes.csl",
+"size": 138019,
+"sha256": "9fa37e7faabf28795309b74b42c459b9586fd8f58529ed2db9f40722db3a7637"
+},
+{
+"path": "apps/vendor/csl/modern-language-association.csl",
+"size": 44381,
+"sha256": "e1432698ef28938d044b06bd45ddcc57d6b974cec25f71007075646a11f99484"
+},
+{
+"path": "apps/vendor/csl/nature.csl",
+"size": 6444,
+"sha256": "15b1272a3c360168e0b51ab9257534b08ced67190ed57be7a1c32cea8fc87be8"
+},
+{
+"path": "apps/vendor/csl/oscola-no-ibid.csl",
+"size": 23213,
+"sha256": "91698866df4e6eac1b7358f19e7a6cf32cfc0122a6cd720a8117011336a6c906"
+},
+{
+"path": "apps/vendor/csl/oscola.csl",
+"size": 23464,
+"sha256": "b51ea5728f78c460746174d1a3944383d8bb6027b606e0c651f14b3af521c923"
+},
+{
+"path": "assets/devices/fire_hd10_sideways_day.jpg",
+"size": 54165,
+"sha256": "8a43ad629e8aac97f28c9bc8f0d678736977ef11b6d012a6c094e27d4ee860df"
+},
+{
+"path": "assets/devices/fire_hd10_sideways_night.jpg",
+"size": 55361,
+"sha256": "efc2ecbb594e54807d6da659a8f911635b4e302c0717948bda5800463c0d13f7"
+},
+{
+"path": "assets/devices/fire_hd10_upright_day.jpg",
+"size": 41916,
+"sha256": "370e49aa775da3632aa491640d66e9f1be08fdb0a51505d4cd39d0ffcc73916b"
+},
+{
+"path": "assets/devices/fire_hd10_upright_night.jpg",
+"size": 41775,
+"sha256": "2aecf44fb63cf481ab3de03808229d6221c300959147aa678d942bf1a277d771"
+},
+{
+"path": "assets/devices/ipad_day.jpg",
+"size": 53054,
+"sha256": "68c352ff36ebb055e22d0617935e4e9dcf7d467a8c6947df7e7454eb71ab6af0"
+},
+{
+"path": "assets/devices/ipad_night.jpg",
+"size": 51614,
+"sha256": "57f39825db58e3ea31bfafdac34f05f3e72260b4643da8725352066fa808d717"
+},
+{
+"path": "assets/devices/iphone_day.jpg",
+"size": 27371,
+"sha256": "8314bb02cbdbe026519b03305372b747d3c31d7c728b15ef504d6de60964c3bb"
+},
+{
+"path": "assets/devices/iphone_night.jpg",
+"size": 26947,
+"sha256": "e3978189c21c7a01508336a07815ee0be530c36aea103570983c5ef7f8cbcda6"
+},
+{
+"path": "assets/devices/mac_mini_4k_day.jpg",
+"size": 52562,
+"sha256": "f7e191d937e012a52316ad0ef27cf64a3c9f7ac50ef153db58119ad91930a832"
+},
+{
+"path": "assets/devices/mac_mini_4k_night.jpg",
+"size": 50503,
+"sha256": "df3758b29969d6a396ee9a2dd345966fb5fb88518f638daa7f9d7f9bd959a28e"
+},
+{
+"path": "assets/devices/macbook_pro_day.jpg",
+"size": 50759,
+"sha256": "58c36fbda96226f8b89ecefe042036ffcdc687cc25040a820a2e97455610591a"
+},
+{
+"path": "assets/devices/macbook_pro_night.jpg",
+"size": 49702,
+"sha256": "e41395b0a97031ce3910b7725366fcc752d653779b15663365c3a079b8c8e147"
+},
+{
+"path": "assets/devices/windows_day.jpg",
+"size": 54415,
+"sha256": "a9c2e50af899e688f84ddbeb12e7ac60bb223cd5bef12c80ff8edff6b23a90da"
+},
+{
+"path": "assets/devices/windows_night.jpg",
+"size": 55357,
+"sha256": "1dc20197b5d683b7aaa0c464289dacf929409ddec524fcf2243eded81e79c15a"
+},
+{
+"path": "assets/icons/apple-touch-icon.png",
+"size": 29173,
+"sha256": "99fc66f44c7e4001a4da57951d6bc0abe88ed9f446de851717796b7389b252a5"
+},
+{
+"path": "assets/icons/favicon-dark.ico",
+"size": 8109,
+"sha256": "982a7de00391ab4aa5a8abe353c154b177415182137cb255e1fe1a2c69fa006d"
+},
+{
+"path": "assets/icons/favicon.ico",
+"size": 8845,
+"sha256": "4a9a127ad98123a0b28e3ad8abac87a9f50afeeafdbd021f4a076e1f21b34b49"
+},
+{
+"path": "assets/icons/shield-192.png",
+"size": 48385,
+"sha256": "67703cca9f4b4a7b04dc3b2992585f8db69b41c0bd34a9e26696e08f7bf38008"
+},
+{
+"path": "assets/icons/shield-32.png",
+"size": 2578,
+"sha256": "c287fa9f73da94edc65c54e4337f982bd188dca60af611e70e1ee18f171a93c3"
+},
+{
+"path": "assets/icons/shield-512.png",
+"size": 253810,
+"sha256": "d394458781f6f1a30668a4242f891c845b8f665174053e33929b127abfd7d5ed"
+},
+{
+"path": "assets/icons/shield-dark-192.png",
+"size": 46845,
+"sha256": "8163e754d56d9706580bbd645a47e61282a68806da5b0940a8d2f5d35bf8469e"
+},
+{
+"path": "assets/icons/shield-dark-32.png",
+"size": 2375,
+"sha256": "b99bc5076e3092cdd8ef970389e30d18c86f2db919b8694491aa3dfaeec9ba38"
+},
+{
+"path": "assets/icons/shield-maskable-512.png",
+"size": 115392,
+"sha256": "57bf373828365bce390ff132d9f8797217c20523877900465eb002e3b809587a"
+},
+{
+"path": "assets/seals/cd.png",
+"size": 502005,
+"sha256": "81bbde2580e336800659b92d4d2c67fa4a6cc48d622744970ee94557e46882dd"
+},
+{
+"path": "assets/seals/cdN.png",
+"size": 493100,
+"sha256": "cff010199862dded4cc4a4c8ca6950ed54b2a32efb4602e0e84c3fa425701997"
+},
+{
+"path": "assets/seals/clavis.png",
+"size": 125133,
+"sha256": "e98f6954289e48ea97366e02c0afbcd82fdd7b2a9868105a207d11cc2693ada0"
+},
+{
+"path": "assets/seals/clavisN.png",
+"size": 58207,
+"sha256": "240d65737bf1717477875458e9ae5a767cc968b2a021f259b4682dacaea641c4"
+},
+{
+"path": "assets/seals/forge.png",
+"size": 384906,
+"sha256": "3040c155f766ecd5ac5db664269c14b01861fbcaabb8d09e4ff702483e83fe21"
+},
+{
+"path": "assets/seals/forgeN.png",
+"size": 419541,
+"sha256": "5b154ecb37a857edefc2f880b7f649e53a04fd5c29eb5090ccfe8ff51d93aaef"
+},
+{
+"path": "assets/seals/ingenium.png",
+"size": 273162,
+"sha256": "da867116ec0f0d30b38e454fb5a1b78b6fb04a52853573d6f6e28a012e6a0057"
+},
+{
+"path": "assets/seals/ingeniumN.png",
+"size": 301534,
+"sha256": "79e8808c880fe4bf7d81e7d1f0764c4ec6ef4bc649537a5cb538906538f5738a"
+},
+{
+"path": "assets/seals/inkwell.png",
+"size": 318699,
+"sha256": "64b96cd0a526497bb1478e28143430b8654421929df5731ab793753a76184178"
+},
+{
+"path": "assets/seals/inkwellN.png",
+"size": 315589,
+"sha256": "e457a7a1ac63c75249c909a8231ff70defbed4d07725c3fac2cae4b35ca41dfa"
+},
+{
+"path": "assets/seals/phaistos.png",
+"size": 30846,
+"sha256": "f6d09e8624d12851089f45429f6b88d73f4bbc12d1be5c2b1d3157e67c59fdd4"
+},
+{
+"path": "fonts/OFL.txt",
+"size": 4726,
+"sha256": "8dd6514a9fda775197cb60408eed394a4022b44a980e762de6e784693bff248e"
+},
+{
+"path": "fonts/cinzel-600-normal-latin-ext.woff2",
+"size": 8344,
+"sha256": "40e2a5e00adcf4e23ef86aaef553a829dfb696f8b01234690de95718f79e89da"
+},
+{
+"path": "fonts/cinzel-600-normal-latin.woff2",
+"size": 15228,
+"sha256": "37543dc7dab57876ceccbd51df4014106d9f847211b39eb9b6a33ef6c7c67b5a"
+},
+{
+"path": "fonts/cormorant-500-italic-latin-ext.woff2",
+"size": 19976,
+"sha256": "6133e3c62476097be0ebf4f0b154f9cf931b4a4d3a52c7a775d770e469d7b617"
+},
+{
+"path": "fonts/cormorant-500-italic-latin.woff2",
+"size": 24152,
+"sha256": "f954fd3367ed68bacceddbcfc9c44efb1754c3f3a4e3fe1ff09ddc05461744e8"
+},
+{
+"path": "fonts/cormorant-500-normal-latin-ext.woff2",
+"size": 30304,
+"sha256": "d0b78842597f7bfbebbb301a1f350337d3e35c66ad7b7a1f0eecf1c325a58d4b"
+},
+{
+"path": "fonts/cormorant-500-normal-latin.woff2",
+"size": 35280,
+"sha256": "c27d01380ad1595adba884ee5a63c5475999ff2bf01d0a2a45c6caa9d75f301d"
+},
+{
+"path": "fonts/cormorant-600-normal-latin-ext.woff2",
+"size": 30304,
+"sha256": "d0b78842597f7bfbebbb301a1f350337d3e35c66ad7b7a1f0eecf1c325a58d4b"
+},
+{
+"path": "fonts/cormorant-600-normal-latin.woff2",
+"size": 35280,
+"sha256": "c27d01380ad1595adba884ee5a63c5475999ff2bf01d0a2a45c6caa9d75f301d"
+},
+{
+"path": "fonts/cormorant-700-normal-latin-ext.woff2",
+"size": 30304,
+"sha256": "d0b78842597f7bfbebbb301a1f350337d3e35c66ad7b7a1f0eecf1c325a58d4b"
+},
+{
+"path": "fonts/cormorant-700-normal-latin.woff2",
+"size": 35280,
+"sha256": "c27d01380ad1595adba884ee5a63c5475999ff2bf01d0a2a45c6caa9d75f301d"
+},
+{
+"path": "fonts/fonts.css",
+"size": 6393,
+"sha256": "b02e17dc96e7e926888cd9a2b4cfdd4bad795d400a030a386eeab310685d905b"
+},
+{
+"path": "fonts/gelasio-400-italic-latin-ext.woff2",
+"size": 25648,
+"sha256": "23f85bf0dcfa0e6e7ccbde857023c5abbe5b07e03fd26915e3b7cbca956a8f41"
+},
+{
+"path": "fonts/gelasio-400-italic-latin.woff2",
+"size": 21832,
+"sha256": "f5c95a60e935fc2e518d736018669c892a2651aea2d065f4bc5f7d42d27a9b42"
+},
+{
+"path": "fonts/gelasio-400-normal-latin-ext.woff2",
+"size": 40836,
+"sha256": "91f2c9a4bb9b6955209ec6835e01104f9f8a5f3b5144c0e5edaaf3bb82a6be86"
+},
+{
+"path": "fonts/gelasio-400-normal-latin.woff2",
+"size": 34796,
+"sha256": "f4a2c06ef7364ed4a435e810e8ad03e9ee7bc77462348d303930fba502e5c893"
+},
+{
+"path": "fonts/gelasio-700-normal-latin-ext.woff2",
+"size": 40836,
+"sha256": "91f2c9a4bb9b6955209ec6835e01104f9f8a5f3b5144c0e5edaaf3bb82a6be86"
+},
+{
+"path": "fonts/gelasio-700-normal-latin.woff2",
+"size": 34796,
+"sha256": "f4a2c06ef7364ed4a435e810e8ad03e9ee7bc77462348d303930fba502e5c893"
+}
+],
+"bytes": 328394290
+}

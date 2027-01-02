@@ -7,9 +7,22 @@ See LICENCE.txt. Every distributed copy carries a build marker.
 THE FORGE ON A WINDOWS PC
 =========================
 
-Build 678 (9t10), 2027-01-01. Made by The Forge, 1 January 2027.
+Build 679 (9t11), 2027-01-02. Made by The Forge, 2 January 2027.
 
-New in 678. The apps The Forge carries are at their newest builds:
+New in 679. The Forge now carries Clavis 224 beside Carpe Diem, Inkwell
+and Ingenium, and The Offline Project whole: its hall, its five rooms
+and its own Author Studio, with Strict and Flexible editing, in every
+language. Both are in the Editor's switch, each with its own seal by Day
+and by Night. Choosing Clavis opens it in the Editor like the other
+apps; choosing The Offline Project shows its card, whose key opens it in
+a full view of its own inside The Forge, with a key to come back. The
+switch's rows no longer shade the chosen app in light blue: every row
+lies flat, the row under the pointer rises and sinks when pressed, and
+the chosen app is marked by a tick and bold ink. The full page carries
+Ingenium 9.18, Carpe Diem 1123, Inkwell 7.58 and Clavis 224, and beside
+it The Offline Project 19, whole.
+
+New in 678, the build before. The apps The Forge carries are at their newest builds:
 Ingenium, whose 3D heads and instruments are now all in one gold, with
 silver to choose in each head's panel, and Carpe Diem and Inkwell.
 Together they are now larger than GitHub keeps in one file, so every
@@ -24,7 +37,7 @@ a page: Ingenium's newest build names them in its own code, and its copy
 was being refused. The full page carries Ingenium 9.18, Carpe Diem 1123
 and Inkwell 7.58.
 
-New in 677, the build before. On the Quiet Screen, the elven valley's middle waterfall
+New in 677. On the Quiet Screen, the elven valley's middle waterfall
 slants again, as it was first made, in its own place, and now has its
 pair beside it, slanting the same way: each pours from the cliff's own
 edge and widens as it falls, behind the bridge, which stays steady; two

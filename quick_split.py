@@ -13,7 +13,7 @@ folder and takes text parts (forge_644/forge_quick_split.py). Any other copy is 
 the Forge-windows repository as quick_split.py by forge_repo_649.py."""
 import hashlib, os, re, sys
 
-IDS = ("forge-bi-ingenium", "forge-bi-cd", "forge-bi-self", "forge-bi-inkwell")
+IDS = ("forge-bi-ingenium", "forge-bi-cd", "forge-bi-self", "forge-bi-inkwell", "forge-bi-clavis")  # 679: Clavis
 HEAD, MID, TAIL = b'window.__forgePart&&window.__forgePart("', b'","', b'");\n'
 
 

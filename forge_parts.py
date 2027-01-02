@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # THE FORGE  |  Copyright (c) 2026 Yannie D. Forest. All rights reserved.
 # NO LICENCE IS GRANTED. See LICENCE.txt.
-"""The Forge 678 · the page and the apps it carries, kept in each repository in files that GitHub keeps.
+"""The Forge 678, with 679's Clavis · the page and the apps it carries, kept in each repository in files that GitHub keeps.
 
 GitHub keeps no file over 100 MiB. From 678 the apps The Forge carries (Ingenium, Carpe Diem, Inkwell and its own lean page)
 are together larger than that, so each of its repositories keeps The Forge in the form its Mac project has kept since 644:
@@ -32,7 +32,7 @@ import re
 import sys
 
 LIMIT = 90 * 1000 * 1000
-IDS = ("forge-bi-ingenium", "forge-bi-cd", "forge-bi-self", "forge-bi-inkwell")
+IDS = ("forge-bi-ingenium", "forge-bi-cd", "forge-bi-self", "forge-bi-inkwell", "forge-bi-clavis")  # 679: Clavis
 DIR = "the_forge_parts"
 LIST = "parts.json"
 

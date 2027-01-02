@@ -1279,6 +1279,96 @@ def _prepare_windows_graphics(prior_failures):
     return args, True
 
 
+# ---------------------------------------------------------------------------
+# 679 (2 January 2027): The Offline Project, carried whole. Her word, asked how The Forge should hold it: "Carry it whole". Its folder
+# (the_offline_project) sits beside the page. The page opens from the disk, where the Offline Project's rooms cannot run, so the app
+# serves that folder on a fixed local address of its own (127.0.0.1:42094, which no other of the owner's apps uses; fixed, so its Author
+# Studio's versions are kept from one start to the next), answering that address only, and the page shows it in a full view of its own
+# inside The Forge's window (never a second window: see CarpeApiSingle).
+OP_PORT = 42094
+_op_server = None
+_op_lock = threading.Lock()
+
+
+def _op_root():
+    d = resource_path("the_offline_project")
+    return d if os.path.isfile(os.path.join(d, "index.html")) else ""
+
+
+def offline_project_url():
+    """{'url': ...} once The Offline Project is served, or {'why': ...} in her words."""
+    global _op_server
+    root = _op_root()
+    if not root:
+        return {"why": "The Offline Project is not in this copy of The Forge."}
+    with _op_lock:
+        if _op_server is None:
+            try:
+                import functools
+                import http.server
+                import socketserver
+
+                class _OPHandler(http.server.SimpleHTTPRequestHandler):
+                    extensions_map = dict(http.server.SimpleHTTPRequestHandler.extensions_map, **{
+                        ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8",
+                        ".json": "application/json", ".webmanifest": "application/manifest+json", ".svg": "image/svg+xml", ".png": "image/png",
+                        ".webp": "image/webp", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".gif": "image/gif", ".ico": "image/x-icon",
+                        ".woff2": "font/woff2", ".woff": "font/woff", ".ttf": "font/ttf", ".otf": "font/otf", ".mp3": "audio/mpeg",
+                        ".mp4": "video/mp4", ".webm": "video/webm", ".wasm": "application/wasm", ".txt": "text/plain; charset=utf-8"})
+
+                    def log_message(self, *a):
+                        pass
+
+                    def end_headers(self):
+                        self.send_header("Cache-Control", "no-store")
+                        super().end_headers()
+
+                    def _own(self):
+                        host = (self.headers.get("Host") or "").strip().lower()
+                        if host in ("127.0.0.1:%d" % OP_PORT, "localhost:%d" % OP_PORT):
+                            return True
+                        self.send_error(421, "This address answers only The Forge's own window.")
+                        return False
+
+                    def do_GET(self):
+                        if self._own():
+                            super().do_GET()
+
+                    def do_HEAD(self):
+                        if self._own():
+                            super().do_HEAD()
+
+                class _OPServer(http.server.ThreadingHTTPServer):
+                    daemon_threads = True
+
+                    def server_bind(self):
+                        # its own address as its name: no lookup of the computer's network name, which can keep a
+                        # server from answering while it waits (the Mac app's skip_server_name_lookup says why)
+                        socketserver.TCPServer.server_bind(self)
+                        self.server_name, self.server_port = self.server_address[0], self.server_address[1]
+
+                    def handle_error(self, request, client_address):
+                        pass   # a view that stops reading (closed, or opened anew) is no fault
+
+                srv = _OPServer(("127.0.0.1", OP_PORT), functools.partial(_OPHandler, directory=root))
+                threading.Thread(target=srv.serve_forever, name="offline-project", daemon=True).start()
+                _op_server = srv
+            except OSError:
+                # the address is taken: by this app's own server from a start before, or by another program
+                try:
+                    import urllib.request
+                    with urllib.request.urlopen("http://127.0.0.1:%d/op_files.json" % OP_PORT, timeout=3) as r:
+                        if b"forge-offline-project" not in r.read():   # the whole list (small), so nothing is cut off
+                            raise OSError("another program")
+                except Exception:
+                    log_problem("offline_project_url: 127.0.0.1:%d is taken" % OP_PORT)
+                    return {"why": "The Offline Project's address on this computer (127.0.0.1:%d) is taken by another program." % OP_PORT}
+            except Exception:
+                log_problem("offline_project_url", sys.exc_info())
+                return {"why": "The Offline Project could not be opened."}
+    return {"url": "http://127.0.0.1:%d/index.html?from=forge" % OP_PORT}
+
+
 class CarpeApiSingle:
     """The API offered on Windows by default: no second native window.
 
@@ -1480,6 +1570,15 @@ class CarpeApi:
 # 644 (forge_guard_644.py): the Forge's own address answers the Forge's own window only. pywebview serves the page from
 # 127.0.0.1; a request that names any other host (a page that has pointed its own name at 127.0.0.1) is refused before any
 # file is read.
+
+# 679: both API classes give the page The Offline Project's own address
+def _api_offline_project_url(self):
+    return offline_project_url()
+
+
+CarpeApiSingle.offline_project_url = _api_offline_project_url
+CarpeApi.offline_project_url = _api_offline_project_url
+
 def _guard_local_server():
     try:
         import webview.http as _wh

@@ -129,6 +129,10 @@ jobs:
           if (Test-Path quick) { Remove-Item quick -Recurse -Force }
           python quick_split.py split the_forge.html quick
           if ($LASTEXITCODE -ne 0) { Write-Error "The quick page could not be made from the_forge.html."; exit 1 }
+          # 679: The Offline Project, carried whole beside the page, every file checked by its length and fingerprint, with its
+          # Author Studio (her word: "Carry it whole")
+          python check_op.py the_offline_project
+          if ($LASTEXITCODE -ne 0) { Write-Error "The Offline Project beside the page is not whole."; exit 1 }
           exit 0
 
       - name: Build The Forge (a program folder)

@@ -1,0 +1,35 @@
+{
+ "name": "The Offline Project",
+ "short_name": "The Offline Project",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f8f5ef",
+ "theme_color": "#f8f5ef",
+ "description": "A study of reading, attention and artificial intelligence, and the apps built as its instruments, each with its live demonstration.",
+ "icons": [
+  {
+   "src": "assets/icons/shield-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "assets/icons/shield-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "assets/icons/shield-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "assets/icons/apple-touch-icon.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  }
+ ]
+}

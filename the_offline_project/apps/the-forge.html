@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Forge · Committee demo</title>
+<style>html,body{height:100%;margin:0}body{display:-webkit-box;display:flex;-webkit-box-align:center;align-items:center;-webkit-box-pack:center;justify-content:center;font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#f8f5ef;color:#1d1828}
+.w{text-align:center;padding:16px}.t{font-size:17px}.p{margin-top:6px;color:#423b52}.e{max-width:36ch;margin:10px auto 0;color:#8f2a2a}
+html.dk body{background:#12101a;color:#f3eefb}html.dk .p{color:#d6cce6}html.dk .e{color:#f1a3a3}</style></head>
+<body><div class="w"><div class="t">The Forge · Committee demo</div><div class="p" id="p"></div><div class="e" id="e" hidden></div></div>
+<script>
+/* This demonstration is larger than one file of the host allows, so it travels in parts. Each part is a small script
+   that hands its share of the page to this one (a page may always load its own scripts); where a script cannot come,
+   the part is read as a file instead. The parts are joined and written into this page, and the app runs as it is.
+   It wears the hall's light (Day, Night, or Auto with the device) and language, as the hall's own loading page does, and,
+   as there, nothing moves by itself: the words say how much has come. (27 December 2026: its line breaks are written "\\n" in
+   this builder, so the script reads them; before, a real line break stood inside a string, the script stopped at once, and only
+   the hall's own way of joining the parts, which the preview uses, could open a page in parts.) */
+(function(){var d=document.documentElement,th="",fr=false;try{th=localStorage.getItem("op:theme")||"";}catch(e){}
+if(th==="dark"||(th!=="light"&&!!(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)))d.className="dk";
+try{var l=localStorage.getItem("op:lang");fr=l?l==="fr":(navigator.language||"").slice(0,2)==="fr";}catch(e){fr=(navigator.language||"").slice(0,2)==="fr";}
+if(fr)d.setAttribute("lang","fr");
+var W=fr?{p:"Ouverture de la d\u00e9monstration\u2026 {n}\u202f%",e:"Cette d\u00e9monstration n\u2019a pas pu s\u2019ouvrir ici ({w})."}:{p:"Opening the demonstration\u2026 {n}%",e:"This demonstration could not be opened here ({w})."};
+window.__opLoader=true;var parts=["the-forge.part1.js", "the-forge.part2.js", "the-forge.part3.js", "the-forge.part4.js", "the-forge.part5.js", "the-forge.part6.js", "the-forge.part7.js", "the-forge.part8.js", "the-forge.part9.js", "the-forge.part10.js", "the-forge.part11.js", "the-forge.part12.js", "the-forge.part13.js", "the-forge.part14.js", "the-forge.part15.js", "the-forge.part16.js", "the-forge.part17.js", "the-forge.part18.js", "the-forge.part19.js", "the-forge.part20.js", "the-forge.part21.js", "the-forge.part22.js", "the-forge.part23.js"],sizes=[6788460, 6727723, 6721190, 6720581, 6720836, 6720581, 6720581, 6720581, 6720581, 6720581, 6720581, 6720581, 6720581, 6720581, 6720581, 6720581, 6720581, 6720581, 6720581, 6720581, 6720581, 6720581, 6720610],total=154649277,got=0,txt=[],slug="the-forge";
+function show(){document.getElementById("p").textContent=W.p.replace("{n}",Math.round(100*got/total));}show();
+function done(){window.__opLoader=false;var h=txt.join("");txt=null;document.open();document.write(h);document.close();}
+function fail(e){var x=document.getElementById("e");x.hidden=false;x.textContent=W.e.replace("{w}",(e&&e.message)||e);}
+function have(i,s){txt[i]=s;got+=sizes[i];show();step(i+1);}
+function byFile(i){fetch(parts[i]).then(function(r){if(!r.ok)throw new Error("part "+(i+1)+": "+r.status);return r.text();}).then(function(s){var a=s.indexOf("\n"),b=s.lastIndexOf("\n)");have(i,JSON.parse(s.slice(a+1,b)));}).catch(fail);}
+window.__opPart=function(sl,i,s){if(sl===slug&&typeof s==="string"&&txt[i]===undefined)have(i,s);};
+function step(i){if(i>=parts.length){done();return;}var sc=document.createElement("script"),t=setTimeout(function(){sc.onerror();},120000);sc.src=parts[i];
+sc.onload=function(){clearTimeout(t);if(txt[i]===undefined)byFile(i);};sc.onerror=function(){clearTimeout(t);sc.onerror=sc.onload=null;if(txt[i]===undefined)byFile(i);};document.head.appendChild(sc);}
+step(0);})();
+</script></body></html>

@@ -1567,10 +1567,6 @@ class CarpeApi:
         return self.focus_app("tabula")
 
 
-# 644 (forge_guard_644.py): the Forge's own address answers the Forge's own window only. pywebview serves the page from
-# 127.0.0.1; a request that names any other host (a page that has pointed its own name at 127.0.0.1) is refused before any
-# file is read.
-
 # 679: both API classes give the page The Offline Project's own address
 def _api_offline_project_url(self):
     return offline_project_url()
@@ -1579,6 +1575,10 @@ def _api_offline_project_url(self):
 CarpeApiSingle.offline_project_url = _api_offline_project_url
 CarpeApi.offline_project_url = _api_offline_project_url
 
+
+# 644 (forge_guard_644.py): the Forge's own address answers the Forge's own window only. pywebview serves the page from
+# 127.0.0.1; a request that names any other host (a page that has pointed its own name at 127.0.0.1) is refused before any
+# file is read.
 def _guard_local_server():
     try:
         import webview.http as _wh

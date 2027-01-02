@@ -363,7 +363,9 @@ jobs:
           if ($p.ExitCode -ne 0) { Write-Error "The installer failed."; exit 1 }
           if (-not (Test-Path "$dir\The Forge.exe")) { Write-Error "The installer did not put the program in $dir."; exit 1 }
           if (-not (Test-Path "$dir\_internal\the_forge.html")) { Write-Error "The installed program has no the_forge.html."; exit 1 }
-          if (@(Get-ChildItem "$dir\_internal\the_forge_parts" -Filter 'forge-bi-*.js' -ErrorAction SilentlyContinue).Count -ne 4) { Write-Error "The installed program does not have the four parts of its page."; exit 1 }
+          # 679: five parts (Clavis joined the apps the Forge carries), and The Offline Project, whole, beside the page
+          if (@(Get-ChildItem "$dir\_internal\the_forge_parts" -Filter 'forge-bi-*.js' -ErrorAction SilentlyContinue).Count -ne 5) { Write-Error "The installed program does not have the five parts of its page."; exit 1 }
+          if (-not (Test-Path "$dir\_internal\the_offline_project\index.html")) { Write-Error "The installed program does not have The Offline Project."; exit 1 }
           $lnk = Join-Path ([Environment]::GetFolderPath('Programs')) 'The Forge.lnk'
           if (-not (Test-Path $lnk)) { Write-Error "No Start menu entry was made."; exit 1 }
           $key = Get-ChildItem 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall' -ErrorAction SilentlyContinue | Where-Object { $_.PSChildName -like 'com.yannieforest.theforge.windows*' }

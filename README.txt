@@ -7,9 +7,21 @@ See LICENCE.txt. Every distributed copy carries a build marker.
 THE FORGE ON A WINDOWS PC
 =========================
 
-Build 679 (9t11), 2027-01-02. Made by The Forge, 2 January 2027.
+Build 680 (9t12), 2027-01-02. Made by The Forge, 2 January 2027.
 
-New in 679. The Forge now carries Clavis 224 beside Carpe Diem, Inkwell
+New in 680. Ingenium's copy inside The Forge is now Ingenium 9.18
+exactly as Ingenium released it. The copy that 678 and 679 carried was
+made before that release and had one fault: once Vesta's hourglass had
+been drawn on Ingenium's Focus page, no other page of Ingenium would
+open. The released copy has the fix, and Fabrica's new instruments
+beside its tree of versions: a loom, a hand press and a tower of floors,
+each in gold or in a deeper silver. On a device that kept the earlier
+copy, the library keeps the released one as the newest and the earlier
+one beside it. Everything 679 brought is as it was. The full page
+carries Ingenium 9.18, Carpe Diem 1123, Inkwell 7.58 and Clavis 224, and
+beside it The Offline Project 19, whole.
+
+New in 679, the build before. The Forge now carries Clavis 224 beside Carpe Diem, Inkwell
 and Ingenium, and The Offline Project whole: its hall, its five rooms
 and its own Author Studio, with Strict and Flexible editing, in every
 language. Both are in the Editor's switch, each with its own seal by Day
@@ -22,7 +34,7 @@ the chosen app is marked by a tick and bold ink. The full page carries
 Ingenium 9.18, Carpe Diem 1123, Inkwell 7.58 and Clavis 224, and beside
 it The Offline Project 19, whole.
 
-New in 678, the build before. The apps The Forge carries are at their newest builds:
+New in 678. The apps The Forge carries are at their newest builds:
 Ingenium, whose 3D heads and instruments are now all in one gold, with
 silver to choose in each head's panel, and Carpe Diem and Inkwell.
 Together they are now larger than GitHub keeps in one file, so every
